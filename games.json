@@ -7,7 +7,7 @@
     "img": "01906.webp",
     "g": "Action, Adventure",
     "r": "•OS: MICROSOFT WINDOWS 10/11, 64-BIT\n•Processor: INTEL CORE i5 9500, AMD RYZEN 5 3500\n•Memory: 16 GB RAM\n•Graphics: NVIDIA GFORCE GTX 1660, AMD RX 5700, INTEL DISCRETE GPU EQUIVALENT\n•Storage: 80 GB available space\n•Additional Notes: SSD required",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -19,9 +19,9 @@
     "img": "01994.webp",
     "g": "Action, Adventure",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "00001",
@@ -139,7 +139,7 @@
     "img": "01703.webp",
     "g": "Acción-aventura, sigilo",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -204,6 +204,18 @@
     "e": ""
   },
   {
+    "id": "02017",
+    "n": "Ace Combat 8 [HV]",
+    "t": "117.9 Gb",
+    "p": "PC",
+    "img": "02017.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "01995",
     "n": "Ace Combat 8 Wings of Theve",
     "t": "60 Gb",
@@ -213,7 +225,7 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "00083",
@@ -331,7 +343,7 @@
     "img": "00690.webp",
     "g": "Estrategia",
     "r": "•Sistema operativo: Windows 98/2000 / XP\n•CPU: Pentium\n•Velocidad de la CPU en MHz: 90 MHz\n•RAM: 16 MB (Windows 95/98), 24 MB (Windows NT)\n•Espacio en disco duro: 50 MB\n•Video RAM: 1MB\n•Tipo de gráficos: 1 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1997",
     "e": ""
   },
@@ -463,7 +475,7 @@
     "img": "00087.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 7, 8 y 10 (64-bits)\n•Procesador: i5 4th gen / AMD RYZEN R5 / Intel i5\n•Memoria: 8 GB de RAM\n•Gráficos: Nvidia GTX 750 / AMD RX 560",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -535,7 +547,7 @@
     "img": "01704.webp",
     "g": "Acción-aventura, survival horror",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -655,7 +667,7 @@
     "img": "01932.webp",
     "g": "Acción, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2021",
     "e": ""
   },
@@ -703,7 +715,7 @@
     "img": "00031.webp",
     "g": "Simulation Games, Simulación",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core i7-8700K or AMD Ryzen 7 1800X\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 980, 4 GB or AMD Radeon RX 590, 8 GB or Intel Arc A380, 6 GB\n•DirectX: Version 12\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -751,7 +763,7 @@
     "img": "00694.webp",
     "g": "Multijugador, Cooperativo en línea, Deducción social, Indie",
     "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•Sistema Operativo: Windows 7, 8, 10\n•Procesador: Intel Pentium E2180 @ 2.00GHz / AMD Turion 64 X2 Mobile TL-64\n•Memoria: 1 Gigas de RAM\n•Gráficos: GeForce 7600 GT / Radeon HD 7310G\n•DirectX: Versión 10\n•Almacenamiento: 250 Megas de espacio disponible",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -955,7 +967,7 @@
     "img": "00042.webp",
     "g": "Acción, Aventura, Indie, Massively Multiplayer, Rol",
     "r": "•Procesador: Intel Core i5-2400/AMD FX-8320 or better\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 670 2GB/AMD Radeon HD 7870 2GB or better\n•DirectX: Version 10\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2017",
     "e": ""
   },
@@ -1027,7 +1039,7 @@
     "img": "00097.webp",
     "g": "Acción, Estrategia",
     "r": "•Sistema Operativo: 64-bit Windows 11 / 10 / 8.1 / 7 with Service Pack 1\n•Intel Celeron G4920 (Legacy: i3-2100) , AMD Athlon 200GE\n•4 GB de RAM\n•Nvidia GeForce GT 1030 (Legacy: Nvidia GeForce GTS 450)\n•AMD Radeon RX 460 (Legacy: ATI Radeon HD 5570)",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -1039,7 +1051,7 @@
     "img": "00046.webp",
     "g": "Acción, Estrategia",
     "r": "•Procesador: 1.4 GHz or faster\n•Memoria: 512 MB RAM\n•Gráficos: 3D Graphics card compatible with DirectX 9.0\n•DirectX: Version 9.0\n•Almacenamiento: 350 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2017",
     "e": ""
   },
@@ -1207,7 +1219,7 @@
     "img": "00060.webp",
     "g": "Action Games, Acción, Aventura",
     "r": "•Procesador: Intel Core i5 2400s @ 2.5 GHz / AMD FX 6350 @ 3.9 GHz\n•Memoria: 6 GB RAM\n•Gráficos: NVIDIA GeForce GTX 660 / AMD Radeon R9 270 (2GB VRAM with Shader Model 5.0)\n•Procesador: Intel Core i7 3770 @ 3.5 GHz / AMD FX 8350 @ 4.0 GHz\n•Memoria: 8 GB RAM",
-    "pr": 200,
+    "pr": 250,
     "a": "2016",
     "e": ""
   },
@@ -1231,7 +1243,7 @@
     "img": "00062.webp",
     "g": "Action Games, Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 (versions 64 bits uniquement)\n•Procesador: AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz\n•Memoria: 8 GB RAM\n•Gráficos: AMD R9 380 /NVIDIA GeForce GTX 960\n•DirectX: Version 12\n•Almacenamiento: 160 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -1281,7 +1293,7 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01931",
@@ -1291,7 +1303,7 @@
     "img": "01931.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•GPU: NVIDIA GeForce GTX 1660 (6 GB), AMD Radeon RX 5500 XT (8 GB) o Intel ARC A580 (8 GB)\n•CPU: AMD Ryzen 5 3600 @ 3.6 GHz o Intel Core i7‑8700K @ 3.7 GHz\n•RAM: 16 GB (doble canal)\n•SSD: 65 GB\n•SO: Windows 10 o Windows 11 (64 bits)\n•DirectX: 12",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -1303,7 +1315,7 @@
     "img": "01933.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2024",
     "e": ""
   },
@@ -1334,12 +1346,12 @@
   {
     "id": "01934",
     "n": "Assassins Creed Valhalla",
-    "t": "83.3 Gb",
+    "t": "38.3 Gb",
     "p": "PS5",
     "img": "01934.webp",
     "g": "Acción, Aventura, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -1411,7 +1423,7 @@
     "img": "01928.webp",
     "g": "Carreras, Simulación, Deportes",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2019",
     "e": ""
   },
@@ -1471,7 +1483,7 @@
     "img": "01602.webp",
     "g": "Plataforma, acción-aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2024",
     "e": ""
   },
@@ -1567,7 +1579,7 @@
     "img": "01613.webp",
     "g": "Shooter en primera persona",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -1579,7 +1591,7 @@
     "img": "01502.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 (20H1 version or newer, 64-bit versions)\n•Procesador: AMD Ryzen 3 1200 or Intel Core i5-2500\n•Memoria: 8 GB RAM\n•Gráficos: 4 GB VRAM, AMD Radeon R9 380 or NVIDIA GeForce GTX 960\n•DirectX: Version 12\n•Almacenamiento: 90 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -1771,7 +1783,7 @@
     "img": "00079.webp",
     "g": "RPG Games, Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10/11 64-bit\n•Procesador: Intel Core i3-8300 / AMD Ryzen 3 2200G\n•Memoria: 8 GB RAM\n•Gráficos: 4 GB VRAM, Nvidia GeForce GTX 1050 Ti / AMD Radeon RX 580\n•DirectX: Version 12\n•Almacenamiento: 52 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -2023,7 +2035,7 @@
     "img": "00107.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: 64-bit Windows 10\n•Procesador: AMD FX-8350/ Core i5 6600K\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce® GTX 1050 / NVIDIA GeForce® GTX 660 2GB or AMD Radeon™ RX 560 / HD 7850 2GB\n•DirectX: Version 11\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -2071,7 +2083,7 @@
     "img": "01961.webp",
     "g": "Acción, Aventura, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -2311,7 +2323,7 @@
     "img": "01326.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: Intel Core2 Duo E8400 or AMD Phenom II x2 550\n•Memoria: 4 GB RAM\n•Gráficos: GeForce GTX 260 or Radeon HD 4850\n•Almacenamiento: 4 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2019",
     "e": ""
   },
@@ -2421,6 +2433,18 @@
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i3-540、AMD Athlon 200GE\n•Memoria: 4 GB RAM\n•Gráficos: Intel HD 4000、AMD Radeon R5 220\n•DirectX: Version 11\n•Almacenamiento: 30 GB available space",
     "pr": 1000,
     "a": "2025",
+    "e": ""
+  },
+  {
+    "id": "02042",
+    "n": "Bloodborne [Port PC]",
+    "t": "25.0 Gb",
+    "p": "PC",
+    "img": "02042.webp",
+    "g": "Acción, Rol",
+    "r": "•Sistema Operativo: Windows 10/11 64-bit\n•Procesador: Intel Core 4th Gen (Haswell) o AMD Ryzen\n•Memoria: 6 GB RAM\n•Gráficos: GPU compatible con Vulkan 1.3\n•Almacenamiento: 25.0 GB available space",
+    "pr": 200,
+    "a": "",
     "e": ""
   },
   {
@@ -2563,19 +2587,19 @@
     "img": "01909.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 / Windows 11\n•Procesador: Intel Core i7-9700 / AMD Ryzen 7 2700X\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce RTX 2070 / AMD Radeon RX 5700 XT / Intel Arc A580\n•Almacenamiento: 100 GB available space",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
   {
     "id": "01504",
-    "n": "Borderlands 4 [HV]",
-    "t": "40.9 Gb",
+    "n": "Borderlands 4",
+    "t": "187.9 Gb",
     "p": "PC",
     "img": "01504.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 / Windows 11\n•Procesador: Intel Core i7-9700 / AMD Ryzen 7 2700X\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce RTX 2070 / AMD Radeon RX 5700 XT / Intel Arc A580\n•Almacenamiento: 100 GB available space",
-    "pr": 200,
+    "pr": 500,
     "a": "2025",
     "e": ""
   },
@@ -2664,6 +2688,18 @@
     "e": ""
   },
   {
+    "id": "02032",
+    "n": "Broken Arrow",
+    "t": "24.2 Gb",
+    "p": "PC",
+    "img": "02032.webp",
+    "g": "Estrategia",
+    "r": "•Sistema Operativo: Windows 10 x64\n•Procesador: Intel Core i7-6700 (4* 3400) / AMD Ryzen 3 2200G (4 * 3500)\n•Memoria: 8 GB RAM\n•Gráficos: GeForce GTX 1650 (4096 MB) / Radeon RX 570 (4096 MB)\n•Almacenamiento: 85 GB available space",
+    "pr": 200,
+    "a": "2025",
+    "e": ""
+  },
+  {
     "id": "00121",
     "n": "Broken Sword Shadow of The Templars Reforged",
     "t": "7.0 Gb",
@@ -2695,7 +2731,7 @@
     "img": "01962.webp",
     "g": "Aventura, Casual",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2024",
     "e": ""
   },
@@ -2851,7 +2887,7 @@
     "img": "01373.webp",
     "g": "Construcción de ciudades, Estrategia",
     "r": "•Sistema Operativo: Windows XP / Vista / 7\n•Procesador: Pentium 166 MHz\n•Memoria: 16 MB RAM\n•Gráficos: GPU compatible DirectDraw\n•Almacenamiento: 300 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "1998",
     "e": ""
   },
@@ -2887,7 +2923,7 @@
     "img": "01112.webp",
     "g": "Terror, Aventura",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i3-2100\n•Memoria: 4 GB RAM\n•Gráficos: GTX 750 / Radeon HD 7850\n•DirectX: Version 11\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2023",
     "e": ""
   },
@@ -2959,7 +2995,7 @@
     "img": "00129.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 7 64-Bit / Windows 8 64-Bit / Windows 8.1 64-Bit\n•Procesador: Intel® Core™ i3-530 @ 2.93 GHz / AMD Phenom™ II X4 810 @ 2.60 GHz\n•Memoria: 6 GB RAM\n•Gráficos: NVIDIA® GeForce® GTS 450 @ 1GB / ATI® Radeon™ HD 5870 @ 1GB\n•DirectX: Version 11\n•Almacenamiento: 55 GB available space\n•Sistema Operativo: und Card:  DirectX Compatible",
-    "pr": 200,
+    "pr": 250,
     "a": "2015",
     "e": ""
   },
@@ -2983,7 +3019,7 @@
     "img": "00708.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows® 10 64 Bit (latest update)\n•Procesador: AMD Ryzen™ 5 1400 or Intel® Core™ i5-6600\n•Memoria: 8 GB RAM\n•Gráficos: AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 960 or Intel® Arc™ A580\n•DirectX: Version 12",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -3019,7 +3055,7 @@
     "img": "02008.webp",
     "g": "Acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -3067,7 +3103,7 @@
     "img": "00765.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 7 64-Bit or later\n•Procesador: Intel Core i3-3225 @ 3.30GHz or equivalent\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 660 2GB / AMD Radeon HD 7850 2GB\n•DirectX: Version 11\n•Almacenamiento: 70 GB available space\n•Sistema Operativo: und Card:  DirectX 11 Compatible",
-    "pr": 200,
+    "pr": 250,
     "a": "2016",
     "e": ""
   },
@@ -3103,7 +3139,7 @@
     "img": "00184.webp",
     "g": "Acción, Primera persona (FPS), Shooter",
     "r": "•Sistemas Operativos: Windows 7, 8 o 10 de 64-Bit\n•Procesador: Intel Core i3-4340 o AMD FX-6300\n•Memoria: 8 Gigas de RAM\n•Gráficos: GeForce GTX 670 | GeForce GTX 1650 o AMD Radeon HD 7950\n•DirectX: Versión 11\n•Almacenamiento: 80 Gigas de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -3118,6 +3154,18 @@
     "pr": 200,
     "a": "2011",
     "e": ""
+  },
+  {
+    "id": "02012",
+    "n": "Call of Duty Modern Warfare 4",
+    "t": "70 Gb",
+    "p": "PC",
+    "img": "02012.webp",
+    "g": "Acción",
+    "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•Sistema Operativo: Windows 10 x64\n•Procesador: AMD Ryzen 5 1400 o Intel Core i5-6600\n•Memoria: 8 Gigas de RAM\n•Gráficos: AMD Radeon RX 470, NVIDIA GeForce GTX 970 | 1060 o Intel Arc A580\n•Almacenamiento: 115 Gigas de espacio disponible",
+    "pr": 300,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "00709",
@@ -3163,7 +3211,7 @@
     "img": "00132.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10 64 Bit (latest update)\n•Procesador: Intel Core i3-4340 or AMD FX-6300\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 960 or AMD Radeon RX 470\n•DirectX: Version 12\n•Almacenamiento: 36 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -3271,7 +3319,19 @@
     "img": "02009.webp",
     "g": "Acción, Casual, Rol, Deportes",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
+    "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02033",
+    "n": "Captain Tsubasa 2 World Fighters",
+    "t": "18.9 Gb",
+    "p": "PC",
+    "img": "02033.webp",
+    "g": "Acción, Deportes",
+    "r": "•Sistema Operativo: Windows 11\n•Procesador: Intel i5-10600K / AMD Ryzen 5-5600X\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GTX 1650 Super (4 GB) / AMD Radeon RX 5600 XT (6 GB)\n•DirectX: Version 12\n•Almacenamiento: 22 GB available space",
+    "pr": 200,
     "a": "2026",
     "e": ""
   },
@@ -3391,7 +3451,7 @@
     "img": "01551.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10 - 64bit\n•Procesador: Intel Core i3-4160\n•Memoria: 4 GB RAM\n•DirectX: Version 9.0\n•Almacenamiento: 500 MB available space\n•Sistema Operativo: und Card:  DirectX 9 compatible",
-    "pr": 50,
+    "pr": 100,
     "a": "2021",
     "e": ""
   },
@@ -3403,8 +3463,20 @@
     "img": "01354.webp",
     "g": "Acción, Aventura, Carreras, Rol, Simulación, Deportes",
     "r": "•Sistema Operativo: Windows 10 - 64bit\n•Procesador: Intel Core i3-4160\n•Memoria: 4 GB RAM\n•Gráficos: Intel HD Graphics 4400 (VRAM 128MB)\n•DirectX: Version 11\n•Almacenamiento: 800 MB available space\n•Sistema Operativo: und Card:  DirectX 11 compatible",
-    "pr": 50,
+    "pr": 100,
     "a": "2019",
+    "e": ""
+  },
+  {
+    "id": "02013",
+    "n": "Castlevania Belmonts Curse",
+    "t": "5.6 Gb",
+    "p": "PS5",
+    "img": "02013.webp",
+    "g": "Acción, Rol",
+    "r": "•Sistema Operativo: Windows11\n•Procesador: Intel Core i5 8400\n•Memoria: 16 GB RAM\n•Gráficos: nVidia Geforce GTX1650\n•DirectX: Version 11\n•Almacenamiento: 10 GB available space",
+    "pr": 1000,
+    "a": "2026",
     "e": ""
   },
   {
@@ -3475,7 +3547,7 @@
     "img": "01738.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 7 or newer\n•Procesador: Intel Core i3 M380\n•Memoria: 2 GB RAM\n•Gráficos: Intel HD 4000\n•DirectX: Version 10\n•Almacenamiento: 1200 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -3583,7 +3655,7 @@
     "img": "00147.webp",
     "g": "Simulación",
     "r": "•Sistema Operativo: Windows® 10 Home 64 Bit\n•Procesador: Intel® Core™ i7-6700K | AMD® Ryzen™ 5 2600X\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia® GeForce™ GTX 970 (4 GB)  | AMD® Radeon™ RX 480 (8 GB)\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -3607,7 +3679,7 @@
     "img": "01607.webp",
     "g": "RPG por turnos, fantasía oscura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -3655,7 +3727,7 @@
     "img": "01505.webp",
     "g": "Acción, Rol",
     "r": "•Sistema Operativo: Windows 11\n•Procesador: Intel Core i5-9600K /AMD Ryzen 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: Nvidia GeForce GTX 1660 Super / AMD Radeon RX 5700 / Intel Arc B570\n•DirectX: Version 12\n•Almacenamiento: 70 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -3739,7 +3811,7 @@
     "img": "00715.webp",
     "g": "Acción",
     "r": "•DirectX: ® 8 (DirectX 8.0a included)",
-    "pr": 50,
+    "pr": 100,
     "a": "2007",
     "e": ""
   },
@@ -3799,7 +3871,7 @@
     "img": "00151.webp",
     "g": "Acción, Aventura, Massively Multiplayer, Rol, Simulación, Estrategia",
     "r": "•Sistema Operativo: Windows 10 64bit\n•Procesador: AMD Ryzen 5 3600 or Intel Core i5-10400F\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1650 or Radeon RX 580\n•DirectX: Version 11\n•Almacenamiento: 115 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
     "e": ""
   },
@@ -3823,7 +3895,7 @@
     "img": "00192.webp",
     "g": "Acción, Táctica",
     "r": "•Procesador: Pentium III 1GHz o equivalente\n•Sistema operativo: Windows 98/2000/XP\n•128 MB RAM\n•778 MB de espacio libre en el disco duro\n•Tarjeta gráfica: 64 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "2002",
     "e": ""
   },
@@ -3931,7 +4003,7 @@
     "img": "01605.webp",
     "g": "Acción-aventura, shooter en tercera persona",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -3945,7 +4017,19 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
+  },
+  {
+    "id": "02014",
+    "n": "Control Resonant",
+    "t": "75.1 Gb",
+    "p": "PC",
+    "img": "02014.webp",
+    "g": "Acción, Aventura, Rol",
+    "r": "•Sistema Operativo: Windows 10 / 11 (64 bit)\n•Procesador: Intel i5-8500 / AMD Ryzen 5 3500\n•Memoria: 16 GB RAM\n•Gráficos: Geforce GTX 1070 / Radeon RX 5600 XT / Intel Arc A580\n•Almacenamiento: 120 GB available space",
+    "pr": 300,
+    "a": "2026",
+    "e": ""
   },
   {
     "id": "00156",
@@ -4027,7 +4111,7 @@
     "img": "01342.webp",
     "g": "Indie, Rol, Simulación, Estrategia",
     "r": "•Sistema Operativo: Windows Vista or later\n•Procesador: 2.0 GHz Dual Core CPU\n•Memoria: 4 GB RAM\n•Gráficos: Intel Graphics\n•DirectX: Version 9.0\n•Almacenamiento: 2 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2014",
     "e": ""
   },
@@ -4077,6 +4161,18 @@
     "r": "",
     "pr": 200,
     "a": "2017",
+    "e": ""
+  },
+  {
+    "id": "02043",
+    "n": "Crash Team Racing Nitro Fueled [Port PC]",
+    "t": "22.1 Gb",
+    "p": "PC",
+    "img": "02043.webp",
+    "g": "Carreras",
+    "r": "",
+    "pr": 200,
+    "a": "2019",
     "e": ""
   },
   {
@@ -4135,7 +4231,7 @@
     "img": "00203.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core i7-4790 or AMD Ryzen 5 1600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1650, 4 GB or AMD Radeon RX 570, 4 GB\n•DirectX: Version 12\n•Almacenamiento: 90 GB available space\n•Sistema Operativo: und Card:  On Board",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -4160,6 +4256,18 @@
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Ryzen 5 2600X / i5-8500\n•Memoria: 16 GB RAM\n•Gráficos: RX 5500 XT / GTX 1060\n•DirectX: Version 12\n•Almacenamiento: 150 GB available space\n•Sistema Operativo: und Card:  Windows Compatible Audio Device",
     "pr": 300,
+    "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02034",
+    "n": "Crimson Moon",
+    "t": "30.2 Gb",
+    "p": "PC",
+    "img": "02034.webp",
+    "g": "Acción, Aventura, Rol",
+    "r": "•Sistema Operativo: Windows 11\n•Procesador: Intel Core i5-8400 / AMD Ryzen 5 2600\n•Memoria: 16 GB RAM\n•Gráficos: Nvidia GeForce GTX 1070 / AMD Radeon RX 5700 / Intel Arc A580\n•DirectX: Version 12\n•Almacenamiento: 50 GB available space\n•Sistema Operativo: und Card: Surround Sound",
+    "pr": 200,
     "a": "2026",
     "e": ""
   },
@@ -4195,7 +4303,7 @@
     "img": "01948.webp",
     "g": "Acción, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -4231,7 +4339,7 @@
     "img": "01699.webp",
     "g": "Survival horror, aventura de acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2025",
     "e": ""
   },
@@ -4500,6 +4608,18 @@
     "e": ""
   },
   {
+    "id": "02059",
+    "n": "Dantes Inferno[Port PC]",
+    "t": "4.2 Gb",
+    "p": "PC",
+    "img": "02059.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 100,
+    "a": "2010",
+    "e": "true"
+  },
+  {
     "id": "00271",
     "n": "Dark Souls II",
     "t": "15.5 Gb",
@@ -4675,7 +4795,7 @@
     "img": "01649.webp",
     "g": "Violencia, Acción, Aventura, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2016",
     "e": ""
   },
@@ -4747,7 +4867,7 @@
     "img": "00222.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 64-bits\n•Procesador: Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)\n•DirectX: Version 11\n•Almacenamiento: 70 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2021",
     "e": ""
   },
@@ -4759,7 +4879,7 @@
     "img": "01955.webp",
     "g": "Disparos, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -4927,7 +5047,7 @@
     "img": "00725.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 (64bit)  / Windows 11 (64bit)\n•Procesador: Intel Core i7-6700 / AMD Ryzen 5 3400G\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060 (6GB) / AMD Radeon RX 580\n•DirectX: Version 12",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -4987,7 +5107,7 @@
     "img": "01707.webp",
     "g": "Survival horror, acción-aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -5059,7 +5179,7 @@
     "img": "00232.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows® 10\n•Procesador: Intel® Core™ i5-3470 or AMD Ryzen™ 3 1200\n•Memoria: 8 GB RAM\n•Gráficos: GeForce GTX 1050 4 GB or AMD Radeon™ RX 560 4 GB\n•DirectX: Version 12\n•Almacenamiento: 80 GB available space\n•Sistema Operativo: und Card:  DirectX compatible",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -5100,20 +5220,20 @@
     "e": ""
   },
   {
-    "id": "01836",
-    "n": "Demon Slayer Kimetsu No Yaiba – the Hinokami Chronicles",
-    "t": "8.9 Gb",
-    "p": "N Switch",
-    "img": "01836.webp",
-    "g": "Acción, Fighting",
-    "r": "",
+    "id": "01546",
+    "n": "Demon Slayer Kimetsu No Yaiba The Hinokami Chronicles",
+    "t": "16.3 Gb",
+    "p": "PC",
+    "img": "01546.webp",
+    "g": "Acción, lucha, fantástico, manga",
+    "r": "•Sistema operativo: Windows 8.1, 64 bits\n•Procesador (CPU): Intel Core i5-2400 o AMD Phenom II X6 1100T\n•Tarjeta gráfica (GPU): Nvidia GeForce GTX 660 (2 GB) o AMD Radeon HD 7950 (3 GB)\n•Memoria RAM: 6 GB\n•Espacio en disco: 25 GB libre\n•DirectX: 11",
     "pr": 200,
-    "a": "2023",
+    "a": "2021",
     "e": ""
   },
   {
     "id": "01547",
-    "n": "Demon Slayer the Hinokami Chronicles 2 [HV]",
+    "n": "Demon Slayer Kimetsu No Yaiba The Hinokami Chronicles 2",
     "t": "15.2 Gb",
     "p": "PC",
     "img": "01547.webp",
@@ -5124,15 +5244,15 @@
     "e": ""
   },
   {
-    "id": "01546",
-    "n": "Demon Slayer the Hinokami Chronicles [HV]",
-    "t": "16.3 Gb",
-    "p": "PC",
-    "img": "01546.webp",
-    "g": "Acción, lucha, fantástico, manga",
-    "r": "•Sistema operativo: Windows 8.1, 64 bits\n•Procesador (CPU): Intel Core i5-2400 o AMD Phenom II X6 1100T\n•Tarjeta gráfica (GPU): Nvidia GeForce GTX 660 (2 GB) o AMD Radeon HD 7950 (3 GB)\n•Memoria RAM: 6 GB\n•Espacio en disco: 25 GB libre\n•DirectX: 11",
+    "id": "01836",
+    "n": "Demon Slayer Kimetsu No Yaiba – the Hinokami Chronicles",
+    "t": "8.9 Gb",
+    "p": "N Switch",
+    "img": "01836.webp",
+    "g": "Acción, Fighting",
+    "r": "",
     "pr": 200,
-    "a": "2021",
+    "a": "2023",
     "e": ""
   },
   {
@@ -5203,7 +5323,7 @@
     "img": "01973.webp",
     "g": "Acción, Vehículos, Multijugador",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -5227,7 +5347,7 @@
     "img": "00237.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 (64 bit)\n•Procesador: Intel Core i5-2300 @ 2.8 GHz or AMD Ryzen 3 1200 @ 3.1GHz or AMD FX-8350 @ 4.2GHz\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GeForce GTX 780 or AMD HD 7950 with 3GB VRAM minimum (Support of Vulkan 1.1 required)\n•Almacenamiento: 55 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -5287,9 +5407,21 @@
     "img": "00283.webp",
     "g": "RPG",
     "r": "•Sistema Operativo: Windows 7 / 8.1 / 10\n•Procesador: 1 Gigahertz (GHz) o más rápido\n•Memoria: 2 GB de RAM\n•Gráficos: Dispositivo gráfico DirectX 9 con controlador WDDM 1.0 o superior\n•DirectX: DirectX 9\n•Almacenamiento: 1 GB de espacio disponible en el disco duro",
-    "pr": 50,
+    "pr": 100,
     "a": "1996",
     "e": ""
+  },
+  {
+    "id": "02060",
+    "n": "Diablo 3 Reaper Of Souls[Port PC]",
+    "t": "47.6 Gb",
+    "p": "PC",
+    "img": "02060.webp",
+    "g": "Acción, Rol",
+    "r": "",
+    "pr": 200,
+    "a": "2014",
+    "e": "true"
   },
   {
     "id": "01384",
@@ -5479,7 +5611,7 @@
     "img": "00727.webp",
     "g": "Casual, Indie, Deportes",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i5-4590 / AMD Ryzen 5 1500X or greater\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA RTX 2070 / AMD Radeon 5700 XT or greater\n•DirectX: Version 11\n•Almacenamiento: 5 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -5580,6 +5712,18 @@
     "e": ""
   },
   {
+    "id": "02063",
+    "n": "Disney Pixar Toy Story 3 Complete Edition",
+    "t": "7.9 Gb",
+    "p": "PC",
+    "img": "02063.webp",
+    "g": "Acción, Aventura",
+    "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i3 – 4130 / AMD equivalent\n•Memoria: 4 GB RAM\n•Gráficos: Radeon HD 7770 / Nvidia equivalent\n•Almacenamiento: 8 GB available space",
+    "pr": 100,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "00788",
     "n": "Disneys Hercules",
     "t": "0.4 Gb",
@@ -5587,7 +5731,7 @@
     "img": "00788.webp",
     "g": "Acción y Plataformas",
     "r": "•Sistema Operativo: Windows 7 / 8 / 10\n•Procesador: 1.8 GHz\n•Memoria RAM: 1 GB\n•Gráficos: 3D graphics compatible con DirectX 9 y 256 MB VRAM\n•DirectX: 9\n•Espacio libre en el Disco duro: 1 Giga",
-    "pr": 50,
+    "pr": 100,
     "a": "1997",
     "e": ""
   },
@@ -5623,7 +5767,7 @@
     "img": "00728.webp",
     "g": "Aventura, Rol, Estrategia",
     "r": "•Sistema Operativo: Windows 7 SP1 64-bit or Windows 8.1 64-bit or Windows 10 64-bit\n•Procesador: Intel Core i5 or equivalent\n•Memoria: 4 GB RAM\n•Gráficos: NVIDIA® GeForce® GTX 550 or ATI™ Radeon™ HD 6XXX or higher\n•DirectX: Version 11\n•Almacenamiento: 35 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2017",
     "e": ""
   },
@@ -5649,7 +5793,7 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01329",
@@ -5674,6 +5818,18 @@
     "pr": 1000,
     "a": "2022",
     "e": ""
+  },
+  {
+    "id": "02028",
+    "n": "Donkey Kong Bananza[Port PC]",
+    "t": "11.7 Gb",
+    "p": "PC",
+    "img": "02028.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "01840",
@@ -5731,7 +5887,7 @@
     "img": "00284.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador:\n•Intel Core i5-3570 @3.4GHz or AMD Ryzen 5 1400 @3.5GHz\n•Memoria:\n•8 GB de RAM\n•NVIDIA Geforce GTX 650 TI (2GB) or AMD HD 7750 (1GB)",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -5947,7 +6103,7 @@
     "img": "01936.webp",
     "g": "Acción, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2020",
     "e": ""
   },
@@ -6012,18 +6168,6 @@
     "e": ""
   },
   {
-    "id": "00261",
-    "n": "Dragons Dogma 2",
-    "t": "56.2 Gb",
-    "p": "PC",
-    "img": "00261.webp",
-    "g": "Acción, Rol",
-    "r": "•Sistema Operativo: Windows 10 (64 bit)/Windows 11 (64 bit)\n•Procesador: Intel Core i5 10600 /  AMD Ryzen 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1070 / AMD Radeon RX 5500 XT with 8GB VRAM\n•DirectX: Version 12",
-    "pr": 200,
-    "a": "2024",
-    "e": ""
-  },
-  {
     "id": "01708",
     "n": "Dragons Dogma 2",
     "t": "53.9 Gb",
@@ -6031,8 +6175,20 @@
     "img": "01708.webp",
     "g": "RPG de acción, mundo abierto",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2024",
+    "e": ""
+  },
+  {
+    "id": "00261",
+    "n": "Dragons Dogma 2 Dark Arisen",
+    "t": "86.2 Gb",
+    "p": "PC",
+    "img": "00261.webp",
+    "g": "Acción, Rol",
+    "r": "•Sistema Operativo: Windows 10 (64 bit)/Windows 11 (64 bit)\n•Procesador: Intel Core i5 10600 /  AMD Ryzen 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1070 / AMD Radeon RX 5500 XT with 8GB VRAM\n•DirectX: Version 12",
+    "pr": 300,
+    "a": "2026",
     "e": ""
   },
   {
@@ -6117,6 +6273,18 @@
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core i3 2.5GHz or equivalent\n•Memoria: 4 GB RAM\n•Gráficos: Geforce GTX 650 or equivalent\n•Almacenamiento: 5 GB available space",
     "pr": 100,
     "a": "2025",
+    "e": ""
+  },
+  {
+    "id": "02044",
+    "n": "Driveclub [Port PC]",
+    "t": "35.4 Gb",
+    "p": "PC",
+    "img": "02044.webp",
+    "g": "Carreras",
+    "r": "",
+    "pr": 200,
+    "a": "2014",
     "e": ""
   },
   {
@@ -6307,7 +6475,7 @@
     "img": "01949.webp",
     "g": "Acción, Aventura, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -6384,18 +6552,6 @@
     "e": ""
   },
   {
-    "id": "01508",
-    "n": "EA SPORTS FC 26 [HV]",
-    "t": "60.8 Gb",
-    "p": "PC",
-    "img": "01508.webp",
-    "g": "Simulación, Deportes",
-    "r": "•Sistema Operativo: Windows 10/11 - 64-Bit (Latest Update).\n•Procesador: AMD Ryzen 5 1600 or Intel Core i5 6600k\n•Memoria: 8 GB RAM\n•Gráficos: AMD RX 570 or Nvidia GTX 1050 Ti\n•DirectX: Version 12\n•Almacenamiento: 100 GB available space\n•Sistema Operativo: und Card:  DirectX: 12 Compatible video card or equivalent (feature level 12_0)",
-    "pr": 200,
-    "a": "2025",
-    "e": ""
-  },
-  {
     "id": "01989",
     "n": "EA SPORTS FC 27",
     "t": "70 Gb",
@@ -6405,17 +6561,17 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01523",
-    "n": "EA SPORTS FC 27 [HV]",
-    "t": "61.2 Gb",
+    "n": "EA Sports FC 27 ",
+    "t": "58.5 Gb",
     "p": "PC",
     "img": "01523.webp",
     "g": "Simulation, Sports",
     "r": "•OS:  Windows 10/11 - 64-Bit (Latest Update).\n•Processor:  AMD Ryzen 5 1600 or Intel Core i5 6600k\n•Memory:  DDR4 Dual Channel 8 GB RAM\n•Graphics:  AMD RX 570 or Nvidia GTX 1050 Ti\n•DirectX:  Version 12\n•Network:  Broadband Internet connection\n•Storage:  100 GB available space\n•Additional Notes:  Estimated performance when set to \"\"Low\"\" preset: 1280x720 @ 60 FPS SSD Recommended",
-    "pr": 500,
+    "pr": 250,
     "a": "2026",
     "e": "true"
   },
@@ -6427,8 +6583,20 @@
     "img": "01548.webp",
     "g": "Deportes",
     "r": "•Sistema operativo: Windows 10 (64 bits) – última actualización\n•Procesador (CPU): Intel Core i7‑6700K  o AMD Ryzen 5 1600\n•Memoria RAM: 10 GB\n•Tarjeta gráfica (GPU): NVIDIA GeForce GTX 1050 Ti 4 GB o AMD Radeon RX 570 4 GB\n•DirectX: Versión 12 (nivel de características 12_0)\n•Almacenamiento: 65 GB de espacio libre en disco duro",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
+    "e": ""
+  },
+  {
+    "id": "02045",
+    "n": "EA Sports UFC 4 [Port PC]",
+    "t": "30.3 Gb",
+    "p": "PC",
+    "img": "02045.webp",
+    "g": "Deportes, Fighting",
+    "r": "",
+    "pr": 200,
+    "a": "2020",
     "e": ""
   },
   {
@@ -6535,7 +6703,7 @@
     "img": "00305.webp",
     "g": "Acción, Rol",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: INTEL CORE I5-8400 or AMD RYZEN 3 3300X\n•Memoria: 12 GB RAM\n•Gráficos: NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB\n•DirectX: Version 12\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -6703,7 +6871,7 @@
     "img": "00736.webp",
     "g": "Acción, Aventura, Indie, Rol",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: intel Core i7-9700/AMD Ryzen 5 5600\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060/AMD Radeon RX 6500 XT\n•DirectX: Version 11\n•Almacenamiento: 16 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -6871,7 +7039,7 @@
     "img": "01710.webp",
     "g": "Shooter en tercera persona, acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -6955,7 +7123,7 @@
     "img": "00791.webp",
     "g": "Carreras, Simuladores, Deportes",
     "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•Sistema Operativo: Windows 10 64-bit (Versión 1709)\n•Procesador: Intel Core i3-2130 o AMD FX 4300\n•Memoria: 8 Gigas de RAM\n•Gráficos: NVIDIA GTX 950 o AMD R9 280\n•DirectX: Versión 12\n•Almacenamiento: 80 Gigas de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2021",
     "e": ""
   },
@@ -7063,7 +7231,7 @@
     "img": "00327.webp",
     "g": "Rol",
     "r": "•Sistema Operativo: Windows Xp Sp3/Windows Vista Sp1/Windows 7\n•Procesador: Amd/Intel Dual-Core 2 Ghz\n•Memoria: 2048 MB RAM\n•Gráficos: 256 Mb 100% Directx 9 And Shaders 3.0 Compatible, Ati Radeon Hd 3850/Nvidia Geforce 8800 Or Higher\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2014",
     "e": ""
   },
@@ -7219,7 +7387,7 @@
     "img": "01950.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -7272,6 +7440,18 @@
     "e": ""
   },
   {
+    "id": "02067",
+    "n": "Farlight 84",
+    "t": "41.6 Gb",
+    "p": "PC Online",
+    "img": "02067.webp",
+    "g": "Acción, Aventura, Massively Multiplayer, Free To Play",
+    "r": "•Sistema Operativo: 64-bit Windows 10\n•Procesador: Intel Core i3-6300 or Equivalent\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce® GTX 660 or Equivalent\n•DirectX: Version 11\n•Almacenamiento: 50 GB available space",
+    "pr": 1000,
+    "a": "2023",
+    "e": ""
+  },
+  {
     "id": "00339",
     "n": "Farm Manager",
     "t": "4.9 Gb",
@@ -7303,7 +7483,7 @@
     "img": "00741.webp",
     "g": "Casual, Indie, Simulación",
     "r": "•Sistema Operativo: Windows 7 64bit or newer\n•Procesador: Dual Core processor\n•Memoria: 4 GB RAM\n•Gráficos: DirectX 11 capable hardware\n•DirectX: Version 11\n•Almacenamiento: 2 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -7615,7 +7795,7 @@
     "img": "01386.webp",
     "g": "Deportes, Fútbol",
     "r": "•Sistema Operativo: Windows 7 / 8.1 / 10 64-bit\n•Procesador: Intel i3-2100 / AMD Phenom II X4 965\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 660 / AMD HD 7850\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2019",
     "e": ""
   },
@@ -7627,7 +7807,7 @@
     "img": "01387.webp",
     "g": "Deportes, Fútbol",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel i3-6100 / AMD Athlon X4 880K\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 660 / AMD Radeon HD 7850\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -7639,7 +7819,7 @@
     "img": "00739.webp",
     "g": "Simulación, Deportes",
     "r": "•Sistema Operativo: Windows 10 - 64-Bit (Latest Update)\n•Procesador: Intel Core i3-6100 @ 3.7GHz or AMD Athlon X4 880K @4GHz\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 660 2GB or AMD Radeon HD 7850 2GB\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2021",
     "e": ""
   },
@@ -7651,7 +7831,7 @@
     "img": "00384.webp",
     "g": "Deportes, Fútbol",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i5 6600k o AMD Ryzen 5 1600\n•Memoria: 8 Gigas de RAM\n•Gráficos: NVIDIA GeForce GTX 1050 Ti o AMD Radeon RX 570\n•DirectX: Versión 12",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -7740,6 +7920,18 @@
     "e": ""
   },
   {
+    "id": "02025",
+    "n": "Fire Emblem Three Houses [Port PC]",
+    "t": "23.5 Gb",
+    "p": "PC",
+    "img": "02025.webp",
+    "g": "",
+    "r": "",
+    "pr": 200,
+    "a": "2026",
+    "e": "true"
+  },
+  {
     "id": "00747",
     "n": "Five Hearts Under One Roof",
     "t": "23.8 Gb",
@@ -7759,7 +7951,7 @@
     "img": "00356.webp",
     "g": "Indie",
     "r": "•Sistema Operativo: XP,Vista,Windows 7, Windows 8\n•Procesador: 2 GHz Intel Pentium 4 or AMD Athlon or equivalent\n•Memoria: 1 GB RAM\n•Gráficos: 1 GB\n•Almacenamiento: 250 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2014",
     "e": ""
   },
@@ -7771,7 +7963,7 @@
     "img": "00354.webp",
     "g": "Acción, Indie, Simulación",
     "r": "•Sistema Operativo: XP,Vista,Windows 7, Windows 8\n•Procesador: 2 GHz Intel Pentium 4 or AMD Athlon or equivalent\n•Memoria: 1 GB RAM\n•Gráficos: 1 GB\n•DirectX: Version 9.0\n•Almacenamiento: 250 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2015",
     "e": ""
   },
@@ -7903,7 +8095,7 @@
     "img": "00748.webp",
     "g": "Casual, Indie, Deportes",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: 1.5 Ghz (Intel Celeron / AMD Athlon 64 x2)\n•Memoria: 2 GB RAM\n•Gráficos: Intel HD Graphics\n•DirectX: Version 9.0c\n•Almacenamiento: 2 GB available space\n•Sistema Operativo: und Card:  DirectX compatible.",
-    "pr": 50,
+    "pr": 100,
     "a": "2014",
     "e": ""
   },
@@ -7989,6 +8181,18 @@
     "r": "",
     "pr": 2000,
     "a": "2023",
+    "e": ""
+  },
+  {
+    "id": "02068",
+    "n": "Fortnite",
+    "t": "47.3 Gb",
+    "p": "PC Online",
+    "img": "02068.webp",
+    "g": "Acción, Free To Play",
+    "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Core i3-3225 3.3 GHz\n•Memoria: 8 GB RAM\n•Gráficos: Intel HD 4000 / AMD Radeon Vega 8\n•DirectX: Version 11\n•Almacenamiento: 47.3 GB available space",
+    "pr": 1000,
+    "a": "2017",
     "e": ""
   },
   {
@@ -8227,7 +8431,7 @@
     "img": "01640.webp",
     "g": "Acción cooperativa, hack and slash",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2023",
     "e": ""
   },
@@ -8239,7 +8443,7 @@
     "img": "00370.webp",
     "g": "Casual, Indie, Simulación, Early Access",
     "r": "•Sistema Operativo: Windows 10 x64\n•Procesador: Ryzen 5 / Core i5 7th Gen\n•Memoria: 8 GB RAM\n•Gráficos: Radeon RX 580 / GeForce GTX 1060\n•DirectX: Version 11\n•Almacenamiento: 5 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -8280,6 +8484,18 @@
     "e": ""
   },
   {
+    "id": "02024",
+    "n": "Gears of War 1 2 3 y Judgment [Port PC]",
+    "t": "32.1 Gb",
+    "p": "PC",
+    "img": "02024.webp",
+    "g": "",
+    "r": "",
+    "pr": 200,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "00485",
     "n": "Gears of War 4",
     "t": "111.0 Gb",
@@ -8304,6 +8520,18 @@
     "e": ""
   },
   {
+    "id": "02015",
+    "n": "Gears Of War E Day",
+    "t": "105.0 Gb",
+    "p": "PC",
+    "img": "02015.webp",
+    "g": "Acción, Aventura",
+    "r": "•Sistema Operativo: Windows 10 64-bit 22H 19045.7291\n•Procesador: AMD Ryzen 5 2600X / Intel i7‑6850K / i5‑10400\n•Memoria: 12 GB RAM\n•Gráficos: Hardware Ray Tracing capable GPU is required. NVIDIA GeForce RTX 5050 / NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 / Radeon RX 9060\n•DirectX: Version 12\n•Almacenamiento: 115 GB available space\n•Sistema Operativo: und Card: Windows compatible audio device",
+    "pr": 500,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "00752",
     "n": "Gears Of War Reloaded",
     "t": "58.5 Gb",
@@ -8311,7 +8539,7 @@
     "img": "00752.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows10 - 19H2\n•Procesador: AMD Ryzen 3 (Four-Core) or Intel i5 Skylake\n•Memoria: 8 GB RAM\n•Gráficos: AMD Radeon RX 480  / RX 5300 or Nvidia GeForce GTX 1650 / 1050 Ti or Intel(R) Arc(TM) A380\n•DirectX: Version 12\n•Almacenamiento: 70 GB available space\n•Sistema Operativo: und Card:  Windows compatible audio device",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -8335,7 +8563,7 @@
     "img": "00753.webp",
     "g": "Acción, Aventura, Indie, Rol",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: Intel Core2 Duo E8400 or AMD Phenom II x2 550\n•Memoria: 4 MB RAM\n•Gráficos: GeForce GTX 260 or Radeon HD 4850\n•Almacenamiento: 4 GB available space\n•Sistema Operativo: und Card:  N/A",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -8395,7 +8623,7 @@
     "img": "01642.webp",
     "g": "Acción en primera persona, parkour ciberpunk",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2023",
     "e": ""
   },
@@ -8496,6 +8724,18 @@
     "e": ""
   },
   {
+    "id": "01508",
+    "n": "God Of War Ascension[Port PC]",
+    "t": "38.5 Gb",
+    "p": "PC",
+    "img": "01508.webp",
+    "g": "Accion",
+    "r": "",
+    "pr": 200,
+    "a": "2025",
+    "e": "true"
+  },
+  {
     "id": "00781",
     "n": "God of War Chains of Olympus",
     "t": "1.3 Gb",
@@ -8517,6 +8757,30 @@
     "r": "•Sistemas operativos soportados: Windows XP, Windows Vista, Windows 7, Windows 8.1 x64\n•Procesador: Procesador Intel Pentium D a 2,6 GHz o AMD Athlon™ 64 X2 3800\n•Memoria RAM: 1 Gigas\n•Tarjeta de vídeo: Tarjeta gráfica de 512 MB compatible con DirectX 9.0\n•Periféricos soportados: teclado, ratón compatible con Windows  | Se Recomienda Tener Joistyck\n•Versión Java: Ultimas actualizaciones",
     "pr": 200,
     "a": "2010",
+    "e": ""
+  },
+  {
+    "id": "02046",
+    "n": "God Of War II HD [Port PC]",
+    "t": "6.6 Gb",
+    "p": "PC",
+    "img": "02046.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 100,
+    "a": "2007",
+    "e": ""
+  },
+  {
+    "id": "02047",
+    "n": "God Of War III Remastered [Port PC]",
+    "t": "27.1 Gb",
+    "p": "PC",
+    "img": "02047.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 200,
+    "a": "2015",
     "e": ""
   },
   {
@@ -8544,6 +8808,18 @@
     "e": ""
   },
   {
+    "id": "02048",
+    "n": "God Of War Sons Of Sparta [Port PC]",
+    "t": "7.4 Gb",
+    "p": "PC",
+    "img": "02048.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 100,
+    "a": "",
+    "e": ""
+  },
+  {
     "id": "01978",
     "n": "Godfall",
     "t": "22.8 Gb",
@@ -8551,7 +8827,7 @@
     "img": "01978.webp",
     "g": "RPG de Acción, Looter-Slasher",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2020",
     "e": ""
   },
@@ -8563,7 +8839,7 @@
     "img": "01951.webp",
     "g": "Acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -8575,7 +8851,7 @@
     "img": "00754.webp",
     "g": "Indie, Rol, Simulación, Estrategia, Early Access",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: AMD or Intel, 3.3 GHz (AMD FX 8300, Intel i5 3000)\n•Memoria: 8 GB RAM\n•Gráficos: AMD/NVIDIA dedicated GPU, 2GB dedicated VRAM (Radeon RX 560, Geforce GTX 1050)\n•DirectX: Version 11\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2021",
     "e": ""
   },
@@ -8623,7 +8899,7 @@
     "img": "00409.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows® 10 (64-bit Required)\n•Procesador: Intel® Core™ i3-9100 / AMD Ryzen™ 3 3200G\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA® GeForce GTX™ 1060 6GB / AMD Radeon™ RX 580 8GB\n•DirectX: Version 11\n•Almacenamiento: 90 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -8647,7 +8923,7 @@
     "img": "01646.webp",
     "g": "Acción, mundo abierto retro",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "1997",
     "e": ""
   },
@@ -8767,7 +9043,7 @@
     "img": "00401.webp",
     "g": "Aventura, Indie",
     "r": "•Sistema Operativo: Windows 7 or later\n•Procesador: Intel Core2 Duo E6750 (2 * 2660) or equivalent /  AMD Athlon 64 X2 Dual Core 5000+ (2 * 2600) or equivalent\n•Memoria: 4 GB RAM\n•Gráficos: Geforce GT 430 (1024 MB) / Radeon HD 5570 (1024 MB)\n•Almacenamiento: 4 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -8887,7 +9163,7 @@
     "img": "00498.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 8.1 de 64 Bits | 7 (64 Bits) | Vista (64 Bits)\n•Procesador:  Intel Core 2 Quad CPU Q6600 a 2,4 GHz (4 CPU) | AMD Phenom 9850\n•Memoria: 4 Gigas de RAM\n•Gráficas: NVIDIA 9800 GT 1 Giga /AMD HD 4870 1 Giga (DX 10, 10.1, 11).\n•Espacio en el Disco: 65 Gigas disponible para la instalación\n•DirectX: Version 11.0c",
-    "pr": 200,
+    "pr": 250,
     "a": "2015",
     "e": ""
   },
@@ -8911,7 +9187,7 @@
     "img": "00793.webp",
     "g": "Acción, Aventura, Carreras",
     "r": "•Procesador: Intel Core 2 Quad CPU Q6600 a 2,4 GHz (4 CPU) o AMD Phenom 9850 Quad-Core (4 CPU) a 2,5 GHz.\n•Tarjeta Gráfica: NVIDIA 9800 GT 1 GB o AMD HD 4870 1 GB (DX 10, 10.1, 11).\n•RAM: 4 GB.",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -8937,6 +9213,30 @@
     "r": "•Sistema Operativo: Windows 7 64-Bit or later\n•Procesador: Intel Core i5 2500K or AMD equivalent\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GT 1030 or Radeon HD 7850\n•DirectX: Version 11\n•Almacenamiento: 15 GB available space",
     "pr": 100,
     "a": "2021",
+    "e": ""
+  },
+  {
+    "id": "02027",
+    "n": "GTRUSMO7 [Port PC]",
+    "t": "122.2 Gb",
+    "p": "PC",
+    "img": "02027.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": "true"
+  },
+  {
+    "id": "01541",
+    "n": "Guitar Hero 5",
+    "t": "11.4 Gb",
+    "p": "PS5",
+    "img": "01541.webp",
+    "g": "Simulación",
+    "r": "Tener la Consola Liberada",
+    "pr": 1000,
+    "a": "2026",
     "e": ""
   },
   {
@@ -9127,7 +9427,7 @@
     "img": "00486.webp",
     "g": "Acción",
     "r": "•Microsoft® Windows® 98SE/Me/XP/2000 y vista\n•Un PC con un procesador equivalente a 733 MHz o superior\n•128 MB de memoria RAM de sistema\n•1.2 GB de espacio libre disponible en el disco duro",
-    "pr": 50,
+    "pr": 100,
     "a": "2003",
     "e": ""
   },
@@ -9223,7 +9523,7 @@
     "img": "00489.webp",
     "g": "Acción, Acción y aventura (Fantasía y Magia)",
     "r": "•Procesador: Pentium III a 600 MHz o equivalente\n•Sistema Operativo: Windows 2000/XP/Vista/7\n•Memoria RAM: 256 Megas\n•Tarjeta de vídeo: 32 Megas GeForce 2 o ATI Radeon DirectX: 9.0\n•Disco Duro: 1 Giga",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -9247,7 +9547,7 @@
     "img": "00497.webp",
     "g": "Acción",
     "r": "•Windows 95/98/2000 / Me / XP\n•266 MHz Intel Pentium II o procesador AMD K6-2\n•64 MB de RAM\n•el espacio libre en disco duro de 500 MB\n•DirectX 8.0\n•8 MB de tarjeta de vídeo con DirectX 8.0 controlador compatible\n•el modo acelerado 3D requiere: tarjeta de vídeo compatible con Direct3D con 8 MB\n•Tarjeta de sonido compatible",
-    "pr": 50,
+    "pr": 100,
     "a": "2001",
     "e": ""
   },
@@ -9343,7 +9643,7 @@
     "img": "01964.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -9487,7 +9787,7 @@
     "img": "01990.webp",
     "g": "Acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2023",
     "e": ""
   },
@@ -9547,7 +9847,7 @@
     "img": "00481.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 7 de 64 bits\n•Procesador: Intel CPU Core i5-2500K 3.3GHz / AMD CPU Phenom II X4 940\n•Memoria: 8 Gigas de RAM\n•Gráficos: NVIDIA GeForce GTX 660 / Radeon HD 7870\n•DirectX: Versión 11\n•Almacenamiento: 130 Gigas de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
     "e": ""
   },
@@ -9559,7 +9859,7 @@
     "img": "00433.webp",
     "g": "Acción",
     "r": "•Sistema operativo: Microsoft Windows 95/98/98SE/ME/XP.\n•Procesador: Intel Pentium II a 300 Mhz o equivalente.\n•Memoria RAM: 64 MB.\n•Gráficos: Tarjeta gráfica de 12 MB compatible con Directx 7.0 o superior con soporte para 3D.",
-    "pr": 50,
+    "pr": 100,
     "a": "2007",
     "e": ""
   },
@@ -9571,7 +9871,7 @@
     "img": "00494.webp",
     "g": "Acción, Acción y aventura, Acción táctica (Espías)",
     "r": "•Sistema Operativo: Windows 10 de 64 bits\n•Procesador: Intel CPU Core i5-2500K a 3,3 GHz | AMD CPU Phenom II X4 940\n•Memoria: 8 Gigas de RAM\n•Gráficos: NVIDIA GeForce GTX 660 | Radeon HD 7870\n•DirectX: Versión 12\n•Almacenamiento: 80 Gigas de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2021",
     "e": ""
   },
@@ -9607,7 +9907,7 @@
     "img": "00493.webp",
     "g": "Acción",
     "r": "•Procesador: Pentium 4 2.4 GHz\n•RAM: 64 MB\n•Sistema Operativo: Windows 98/ME/2000/XP\n•RAM: 128 MB\n•Tarjeta Gráfica: 16 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "2000",
     "e": ""
   },
@@ -9619,7 +9919,7 @@
     "img": "00435.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 98/2000/ME/XP\n•Procesador: Pentium III 800MHz\n•Memoria: 256 MB RAM\n•Gráficos: 100% DirectX 8.1 compatible 3D accelerator video card with at least 32Mb RAM\n•DirectX: Version 8.1\n•Almacenamiento: 2 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2014",
     "e": ""
   },
@@ -9751,7 +10051,7 @@
     "img": "00439.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 7/8/10 all x64\n•Procesador: Intel Core i5-4570T (2.9 GHz) or equivalent or AMD FX-6100 (3.3 GHz) or equivalent\n•Memoria: 6144 MB RAM\n•Gráficos: GeForce GTX 560 TI (1024 MB) or equivalent or Radeon R7 260X (2048 MB) or equivalent\n•Almacenamiento: 38 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2016",
     "e": ""
   },
@@ -9823,7 +10123,7 @@
     "img": "00477.webp",
     "g": "Aventura, Rol",
     "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•Sistema Operativo: Windows 10 64-bits\n•Procesador: Intel Core i5-2500K de 3.3 GHz o AMD FX 6300 de 3.5 GHz\n•Memoria: 8 Gigas de RAM\n•Gráficos: Nvidia GeForce GTX 780 (3 Gigas) o AMD Radeon R9 290 (4 Gigas)\n•DirectX: Versión 12\n•Almacenamiento: 100 Gigas de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -10008,6 +10308,18 @@
     "e": ""
   },
   {
+    "id": "02061",
+    "n": "Hyrule Warriors Age Of Calamity [Port PC]",
+    "t": "23.8 Gb",
+    "p": "PC",
+    "img": "02061.webp",
+    "g": "Acción, Hack and Slash",
+    "r": "",
+    "pr": 200,
+    "a": "2020",
+    "e": ""
+  },
+  {
     "id": "01391",
     "n": "Hytale",
     "t": "3.4 Gb",
@@ -10123,7 +10435,7 @@
     "img": "01938.webp",
     "g": "Acción, Aventura, Rol",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -10185,6 +10497,18 @@
     "r": "",
     "pr": 500,
     "a": "2020",
+    "e": ""
+  },
+  {
+    "id": "02049",
+    "n": "Infamous Second Son [Port PC]",
+    "t": "17.5 Gb",
+    "p": "PC",
+    "img": "02049.webp",
+    "g": "Acción, Aventura, Open World",
+    "r": "",
+    "pr": 200,
+    "a": "2014",
     "e": ""
   },
   {
@@ -10279,7 +10603,7 @@
     "img": "01497.webp",
     "g": "Simulator",
     "r": "•Sistema operativo: Windows (64-bit) 10\n•Procesador: Intel Core i5-4690 o AMD FX-8350\n•Memoria RAM: 8 GB\n•Tarjeta gráfica: NVIDIA GeForce GTX 1050 o AMD Radeon RX 570 (4 GB o más de VRAM)\n•Espacio en disco: 6 GB libre",
-    "pr": 50,
+    "pr": 100,
     "a": "2026",
     "e": ""
   },
@@ -10315,7 +10639,7 @@
     "img": "01940.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -10459,7 +10783,7 @@
     "img": "01941.webp",
     "g": "Simulación, Estrategia",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2025",
     "e": ""
   },
@@ -10519,7 +10843,7 @@
     "img": "00461.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Vista SP2 / Windows 7.1 SP1 / Windows 8.1 (64-bit Operating System Required)\n•Procesador: Intel Core i5-2500k, 3.3GHz / AMD Phenom II X6 1075T 3GHz\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 670 (2GB) / AMD Radeon HD 7870 (2GB)\n•Almacenamiento: 54 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2015",
     "e": ""
   },
@@ -10591,7 +10915,7 @@
     "img": "00762.webp",
     "g": "Acción, Indie",
     "r": "•Sistema Operativo: Windows 7, 8, 8.1, 10 x64\n•Procesador: Intel Pentium E2180 (2 * 2000) or equivalent\n•Memoria: 1 GB RAM\n•Gráficos: GeForce 7600 GT (256 MB)\n•DirectX: Version 10\n•Almacenamiento: 200 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2019",
     "e": ""
   },
@@ -10627,7 +10951,7 @@
     "img": "01700.webp",
     "g": "Acción-aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -10680,6 +11004,30 @@
     "e": ""
   },
   {
+    "id": "02062",
+    "n": "Killzone 3[Port PC]",
+    "t": "44.6 Gb",
+    "p": "PC",
+    "img": "02062.webp",
+    "g": "Acción, Disparos",
+    "r": "",
+    "pr": 200,
+    "a": "2011",
+    "e": ""
+  },
+  {
+    "id": "02050",
+    "n": "Killzone Shadow Fall [Port PC]",
+    "t": "58.0 Gb",
+    "p": "PC",
+    "img": "02050.webp",
+    "g": "Acción, Disparos",
+    "r": "",
+    "pr": 250,
+    "a": "2013",
+    "e": ""
+  },
+  {
     "id": "00794",
     "n": "King of Bones",
     "t": "4.4 Gb",
@@ -10699,7 +11047,7 @@
     "img": "00600.webp",
     "g": "Simulacion",
     "r": "•Procesador: Pentium II 350 MHz (recomendado Pentium III 500).\n•Memoria RAM: 64 MB (recomendado 128 MB).\n•Sistema Operativo: Windows 95/98/ME/2000/XP.\n•Almacenamiento: 40 MB de disco duro (recomendado 500 MB).",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -10711,7 +11059,7 @@
     "img": "00559.webp",
     "g": "RPG Games, Acción, Aventura, Rol",
     "r": "•Sistema Operativo: OS 64-bit Windows 7 or 64-bit Windows 8 (8.1) or Windows 10\n•Procesador: Intel CPU Core i5-2500K 3.3GHz, AMD CPU Phenom II X4 940\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GPU GeForce GTX 660, AMD GPU Radeon HD 7870\n•DirectX: Version 11\n•Almacenamiento: 70 GB available space\n•Sistema Operativo: und Card:  Integrated",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
     "e": ""
   },
@@ -10771,7 +11119,7 @@
     "img": "00560.webp",
     "g": "Action Games, Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 64-bit (ver.1909 or later)\n•Procesador: Intel® Core™ i5-3330 / AMD Ryzen™3 1200\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA® GeForce® GTX 760 (VRAM 2GB) / AMD Radeon™ R7 260X (VRAM 2GB)\n•DirectX: Version 11\n•Almacenamiento: 75 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -10795,7 +11143,7 @@
     "img": "00508.webp",
     "g": "Indie, Estrategia",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Dual Core CPU\n•Memoria: 4 GB RAM\n•Gráficos: OpenGL 3.0 compliant with 1.0GB of video RAM.\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -10807,7 +11155,7 @@
     "img": "00509.webp",
     "g": "Estrategia",
     "r": "•Sistema Operativo: Windows XP Service Pack 3\n•Procesador: Dual Core CPU\n•Gráficos: OpenGL 3.0 compliant with 512MB of video RAM.\n•Almacenamiento: 1500 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2016",
     "e": ""
   },
@@ -10819,7 +11167,7 @@
     "img": "00510.webp",
     "g": "Indie, Estrategia",
     "r": "•Sistema Operativo: Windows 7\n•Procesador: Dual Core CPU\n•Memoria: 1 GB RAM\n•Gráficos: OpenGL 3.0 compliant with 512MB of video RAM.\n•Almacenamiento: 500 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -10831,7 +11179,7 @@
     "img": "00511.webp",
     "g": "Indie, Estrategia",
     "r": "•Sistema Operativo: Windows 7\n•Procesador: Dual Core CPU\n•Memoria: 4 GB RAM\n•Gráficos: OpenGL 3.0 compliant with 512MB of video RAM.\n•Almacenamiento: 2 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2020",
     "e": ""
   },
@@ -11083,7 +11431,7 @@
     "img": "01713.webp",
     "g": "Acción-aventura, plataformas",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2024",
     "e": ""
   },
@@ -11145,6 +11493,18 @@
     "r": "•Sistema Operativo: Microsoft Windows 7 / XP SP3\n•Procesador: 2.7 GHz Intel Pentium 4 class or AMD Athlon or equivalent processor\n•Memoria: 2 GB RAM\n•Gráficos: 256 MB 3D video card supporting Shaders 3.0 (NVIDIA 8800 GT or higher, ATI Radeon HD 3870 or higher)",
     "pr": 100,
     "a": "2014",
+    "e": ""
+  },
+  {
+    "id": "02029",
+    "n": "LEGO Star Wars 2 The Original Trilogy",
+    "t": "1.7 Gb",
+    "p": "PS5",
+    "img": "02029.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
     "e": ""
   },
   {
@@ -11227,7 +11587,7 @@
     "img": "01701.webp",
     "g": "RPG de acción, Soulslike",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -11311,7 +11671,7 @@
     "img": "01655.webp",
     "g": "RPG de acción, samuráis",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -11323,7 +11683,7 @@
     "img": "00797.webp",
     "g": "Indie",
     "r": "•Sistema Operativo: Windows XP, Vista, 7\n•Procesador: 2 GHz\n•Memoria: 512 Megas de RAM\n•Disco Duro: 150 Megas de espacio libre\n•Gráficos: Necesita Shader Model 3.0\n•Versión de DirectX®: 9.0c",
-    "pr": 50,
+    "pr": 100,
     "a": "2011",
     "e": ""
   },
@@ -11395,7 +11755,7 @@
     "img": "01965.webp",
     "g": "Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2017",
     "e": ""
   },
@@ -11503,7 +11863,7 @@
     "img": "01715.webp",
     "g": "RPG de acción, Soulslike",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -11671,7 +12031,7 @@
     "img": "00863.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: 64-bit Windows 10 / Windows 11\n•Procesador: Intel Core i5-10400 or AMD Ryzen 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GTX 1060 or AMD RX 5500 XT\n•Almacenamiento: 80 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -11755,7 +12115,7 @@
     "img": "00593.webp",
     "g": "Aventura",
     "r": "•Windows XP/Vista\n•Procesador: Pentium III 1.2 Ghz\n•Memoria RAM: 256 MB\n•Video: 64 Mb compatible con DirextX 9c\n•Disco duro: 600 Mb",
-    "pr": 50,
+    "pr": 100,
     "a": "2005",
     "e": ""
   },
@@ -11839,7 +12199,7 @@
     "img": "00544.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: Intel I5-2500K, AMD FX-8120\n•Memoria: 6 GB RAM\n•Gráficos: 2GB of Video Memory & NVIDIA GeForce GTX 660, AMD Radeon HD7870\n•Almacenamiento: 50 GB available space\n•Sistema Operativo: und Card:  DirectX Compliant Sound card",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -11851,7 +12211,7 @@
     "img": "01608.webp",
     "g": "Acción-aventura, narrativa",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -11971,7 +12331,7 @@
     "img": "01379.webp",
     "g": "Plataformas, Arcade",
     "r": "•Sistema Operativo: Windows XP / Vista / 7\n•Procesador: 1.0 GHz\n•Memoria: 256 MB RAM\n•Gráficos: GPU compatible DirectX 8\n•Almacenamiento: 50 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -11998,6 +12358,18 @@
     "pr": 200,
     "a": "2017",
     "e": ""
+  },
+  {
+    "id": "02023",
+    "n": "Mario Kart World [Port PC]",
+    "t": "22.9 Gb",
+    "p": "PC",
+    "img": "02023.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "01854",
@@ -12091,7 +12463,7 @@
     "img": "00550.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows XP/Vista/7/8/10\n•Procesador: Intel Core 2 Quad Q6600 (2.4 GHz) / AMD Phenom x4 9850 (2.5 GHz)\n•Memoria: 4 GB RAM\n•Gráficos: GeForce GT 430 (1024 MB)/ Radeon HD 6850 (1024 MB)\n•DirectX: Version 9.0c\n•Almacenamiento: 14 GB available space\n•Sistema Operativo: und Card:  DirectX compatible",
-    "pr": 200,
+    "pr": 250,
     "a": "2016",
     "e": ""
   },
@@ -12115,7 +12487,7 @@
     "img": "01408.webp",
     "g": "Acción, Aventura, Casual, Indie",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core 2 Duo E6550 or Athlon 64 X2 6400+\n•Memoria: 4 GB RAM\n•Gráficos: NVIDIA GeForce GT 320, 1 GB or AMD Radeon HD 6570, 1 GB or Intel HD Graphics\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -12211,7 +12583,7 @@
     "img": "01956.webp",
     "g": "Action Games, Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -12223,7 +12595,7 @@
     "img": "00551.webp",
     "g": "Acción, Aventura, Casual",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i3-4160, 3.6 GHz or AMD equivalent\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 950 or AMD Radeon RX 470\n•DirectX: Version 12\n•Almacenamiento: 75 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -12271,7 +12643,7 @@
     "img": "00554.webp",
     "g": "Acción, Rol",
     "r": "•Sistema Operativo: 64-bit Windows 7, Windows 8.1 and Windows 10\n•Procesador: Intel Core i5 3570 or AMD FX-6350\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 660 2GB, AMD Radeon 7850 2GB\n•DirectX: Version 11\n•Almacenamiento: 55 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -12355,7 +12727,7 @@
     "img": "00564.webp",
     "g": "Action Games, Acción, Simulación",
     "r": "•Sistema Operativo: Windows 10 (64-bit versions)\n•Procesador: Intel i5 8400 | AMD Ryzen 5 2600\n•Memoria: 16 GB RAM\n•Gráficos: 6GBs VRAM | NVIDIA GTX-1060 | AMD Radeon RX 590\n•DirectX: Version 12\n•Almacenamiento: 80 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -12417,6 +12789,18 @@
     "r": "•Sistema Operativo: Windows 10, 11 (x64)\n•Procesador: Intel Core i5 @ 3.3GHz or AMD @ 3.5GHz\n•Memoria: 8 GB RAM\n•Gráficos: DirectX 11 compatible GPU, 6GB dedicated VRAM (Intel Arc A580 / GeForce GTX 1060 / Radeon RX 580)\n•DirectX: Version 11\n•Almacenamiento: 20 GB available space",
     "pr": 200,
     "a": "2021",
+    "e": ""
+  },
+  {
+    "id": "02051",
+    "n": "Medievil [Port PC]",
+    "t": "32.1 Gb",
+    "p": "PC",
+    "img": "02051.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 200,
+    "a": "2019",
     "e": ""
   },
   {
@@ -12511,7 +12895,7 @@
     "img": "00804.webp",
     "g": "Acción, Indie, Rol",
     "r": "•Sistema Operativo: Windows 7 and above\n•Procesador: Dual Core\n•Gráficos: DX11 compliant graphics card",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -12739,7 +13123,7 @@
     "img": "00641.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel Core i5-4440 or equivalent\n•Memoria: 8 GB RAM\n•Gráficos: GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870\n•DirectX: Version 11\n•Almacenamiento: 59 GB available space\n•Sistema Operativo: und Card:  DirectX Compatible Sound Card",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -12835,7 +13219,7 @@
     "img": "00654.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: 64-bit: Vista SP2, Win 7 SP1, Win 8.1\n•Procesador: Intel Core i5-750, 2.67 GHz  |  AMD Phenom II X4 965, 3.4 GHz\n•Memoria: 3 GB RAM\n•Gráficos: NVIDIA GeForce GTX 460  |  AMD Radeon HD 5850\n•DirectX: Version 11\n•Almacenamiento: 44 GB available space\n•Sistema Operativo: 64-bit: Win 7 SP1, Win 8.1",
-    "pr": 200,
+    "pr": 250,
     "a": "2014",
     "e": ""
   },
@@ -12967,7 +13351,7 @@
     "img": "01486.webp",
     "g": "Sandbox, Survival",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Celeron J4105\n•Memoria: 4 GB RAM\n•Gráficos: Intel HD Graphics 4000",
-    "pr": 50,
+    "pr": 100,
     "a": "2011",
     "e": ""
   },
@@ -13087,7 +13471,7 @@
     "img": "00887.webp",
     "g": "Estrategia",
     "r": "•SO: Windows 7 SP1, Windows 8.1, Windows 10 ( Solo 64-bit)\n•Procesador: Intel Core i3-550 @ 3.0 GHz or AMD Phenom II X4 945 @ 3.0 GHz or equivalent\n•Memoria: 4 GB de RAM\n•Gráficos: NVIDIA GeForce GTX460v2 or AMD HD7750 (1024 MB VRAM with Shader Model 5.0 or better)\n•DirectX: Versión 11\n•Almacenamiento: 2 GB de espacio disponible",
-    "pr": 50,
+    "pr": 100,
     "a": "2017",
     "e": ""
   },
@@ -13111,7 +13495,7 @@
     "img": "01683.webp",
     "g": "Carreras, motocross",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2022",
     "e": ""
   },
@@ -13202,12 +13586,12 @@
   {
     "id": "01517",
     "n": "Monster Hunter Wilds [HV]",
-    "t": "61.9 Gb",
+    "t": "112.6 Gb",
     "p": "PC",
     "img": "01517.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows®10 (64-bit Required)/Windows®11 (64-bit Required)\n•Procesador: Intel® Core™ i5-10400 or Intel® Core™ i3-12100 or AMD Ryzen™ 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA® GeForce® GTX 1660(VRAM 6GB) or AMD Radeon™ RX 5500 XT(VRAM 8GB)\n•DirectX: Version 12\n•Almacenamiento: 75 GB available space",
-    "pr": 200,
+    "pr": 500,
     "a": "2025",
     "e": ""
   },
@@ -13303,7 +13687,7 @@
     "img": "00668.webp",
     "g": "Lucha",
     "r": "•S.O: Windows XP o versiones posteriores\n•Procesador: Pentium II o superior,\n•Memoria RAM: 64 MB de RAM\n•Compatible con DirectX 8.0a\n•Espacio en disco: 100MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1992",
     "e": ""
   },
@@ -13321,8 +13705,8 @@
   },
   {
     "id": "01518",
-    "n": "Mortal Kombat 1 [HV]",
-    "t": "141.5 Gb",
+    "n": "Mortal Kombat 1",
+    "t": "146.5 Gb",
     "p": "PC",
     "img": "01518.webp",
     "g": "Acción",
@@ -13375,7 +13759,7 @@
     "img": "00669.webp",
     "g": "Lucha",
     "r": "•S.O: Windows XP o versiones posteriores\n•Procesador: Pentium II o superior,\n•Memoria RAM: 64 MB de RAM\n•Compatible con DirectX 8.0a\n•Espacio en disco: 70MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1993",
     "e": ""
   },
@@ -13387,7 +13771,7 @@
     "img": "00670.webp",
     "g": "Lucha",
     "r": "•S.O: Windows XP o versiones posteriores\n•Procesador: Pentium II o superior,\n•Memoria RAM: 64 MB de RAM\n•Compatible con DirectX 8.0a\n•Espacio en disco: 100MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1995",
     "e": ""
   },
@@ -13399,7 +13783,7 @@
     "img": "00671.webp",
     "g": "Lucha",
     "r": "•Sistema Operativo: 7 / 8 / 10\n•Procesador: 1.8 GHz\n•Memoria Ram: 512MB\n•Gráficos: 3D graphics card compatible with DirectX 7\n•(compatible with DirectX 9 recommended)\n•Espacio en disco: 2GB",
-    "pr": 50,
+    "pr": 100,
     "a": "1997",
     "e": ""
   },
@@ -13435,7 +13819,7 @@
     "img": "00672.webp",
     "g": "Lucha",
     "r": "•Procesador: 1.8 GHz\n•Memoria Ram: 512MB\n•Gráficos: 3D graphics card compatible with DirectX 7\n•(compatible with DirectX 9 recommended)\n•Espacio en disco: 2GB",
-    "pr": 50,
+    "pr": 100,
     "a": "1996",
     "e": ""
   },
@@ -13459,9 +13843,9 @@
     "img": "01998.webp",
     "g": "",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01986",
@@ -13471,7 +13855,7 @@
     "img": "01986.webp",
     "g": "",
     "r": "",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -13519,7 +13903,7 @@
     "img": "01663.webp",
     "g": "Carreras, simulación deportiva",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2024",
     "e": ""
   },
@@ -13603,7 +13987,7 @@
     "img": "00625.webp",
     "g": "Acción, Indie, Rol, Simulación, Estrategia",
     "r": "•Sistema Operativo: Windows 7 (64-bit only)\n•Procesador: Intel® Core™ i3-8100 / AMD Ryzen™ 3 1200 / Snapdragon X Elite\n•Memoria: 6 GB RAM\n•Gráficos: Intel® UHD Graphics 630 / NVIDIA® GeForce® GTX 660 2GB / AMD Radeon™ HD 7850 2GB\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -13615,7 +13999,7 @@
     "img": "00656.webp",
     "g": "Action Games, Acción, Rol",
     "r": "•Sistema Operativo: Windows® XP\n•Procesador: Intel Pentium 4 2.0 GHz or AMD 2.5 GHz\n•Memoria: 512MB RAM\n•Gráficos: 3D graphics card with 64MB RAM\n•Sistema Operativo: und:  Standard audio\n•Sistema Operativo: Windows XP or greater\n•Procesador: Intel Core Duo 2.0 GHz or AMD Athlon 64 X2 3600+",
-    "pr": 50,
+    "pr": 100,
     "a": "2010",
     "e": ""
   },
@@ -13639,7 +14023,7 @@
     "img": "00649.webp",
     "g": "Acción, Rol",
     "r": "•Sistema Operativo: XP/Vista/Windows 7\n•Procesador: 2.1Ghz or higher\n•Memoria: 1.2 GB\n•Gráficos: Card:  128 MB+\n•Sistema Operativo: und:  DirectX Compatible Sound Card\n•DirectX: ®:  9.0c",
-    "pr": 50,
+    "pr": 100,
     "a": "2011",
     "e": ""
   },
@@ -13652,6 +14036,18 @@
     "g": "Acción, Indie",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i5 9500 / Ryzen 3400\n•Memoria: 12 GB RAM\n•Gráficos: GeForce GTX 1060 / Intel Xe 2 Graphics / Radeon RX 580\n•DirectX: Version 11\n•Almacenamiento: 11 GB available space",
     "pr": 100,
+    "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02030",
+    "n": "MOUSE PI For Hire",
+    "t": "22 Gb",
+    "p": "PS5",
+    "img": "02030.webp",
+    "g": "",
+    "r": "",
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -13735,7 +14131,7 @@
     "img": "01489.webp",
     "g": "Deportes",
     "r": "•Sistema Operativo: Windows XP 32-bit\n•Procesador: Intel Pentium 4 1.8 GHz / AMD Athlon XP 1700+\n•Memoria: 1 GB RAM\n•Gráficos: AMD Radeon X600 / NVIDIA GeForce 210",
-    "pr": 50,
+    "pr": 100,
     "a": "2026",
     "e": ""
   },
@@ -13795,7 +14191,7 @@
     "img": "00876.webp",
     "g": "Simulation Games, Indie, Carreras, Simulación",
     "r": "•Sistema Operativo: 64bit versions of Windows 7, Windows 8, Windows 10\n•Procesador: +3 GHZ dual core processor\n•Memoria: 6 GB RAM\n•Gráficos: Nvidia GTX 960 or AMD equivalent\n•DirectX: Version 9.0\n•Almacenamiento: 1 GB available space\n•Sistema Operativo: und Card:  DirectX Compatible Soundcard",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -13963,7 +14359,7 @@
     "img": "01519.webp",
     "g": "Deportes",
     "r": "•Sistema Operativo: Windows 10 64-Bit (latest update)\n•Procesador: Intel® Core™ i3-9100 or AMD Ryzen™ 3 1200\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA® GeForce® GTX 1060 5 GB or AMD Radeon™ RX 5500 XT 4 GB or Intel® Arc™ A580\n•DirectX: Version 12\n•Almacenamiento: 110 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -13975,7 +14371,7 @@
     "img": "01664.webp",
     "g": "Shooter en primera persona",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2021",
     "e": ""
   },
@@ -14023,7 +14419,7 @@
     "img": "00658.webp",
     "g": "Carreras",
     "r": "•Sistema Operativo Windows, 98, ME, 2000, XP, 7\n•CPU: Intel Pentium III (o compatible) de 800 Mhz o más\n•Tarjeta de vídeo compatible con DirectX 8.1 de 32 Megas\n•128 Megas de memoria RAM o más\n•1.2 Gigas de espacio libre en el disco duro\n•Tarjeta de sonido compatible con Directx",
-    "pr": 50,
+    "pr": 100,
     "a": "2002",
     "e": ""
   },
@@ -14107,7 +14503,7 @@
     "img": "00681.webp",
     "g": "Conducción, GT, Arcade",
     "r": "•SO: Windows 95/98\n•Procesador: Pentium @ 200 MHz\n•Memoria: 32MB.\n•Disco Duro: 150MB Libres\n•Memoria de video: 4 MB\n•Tarjeta de sonido: DirectX Compatible",
-    "pr": 50,
+    "pr": 100,
     "a": "2000",
     "e": ""
   },
@@ -14167,7 +14563,7 @@
     "img": "01665.webp",
     "g": "Carreras, mundo abierto",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -14203,7 +14599,7 @@
     "img": "00683.webp",
     "g": "Conduccion",
     "r": "•Sistema operativo: Windows 98 / ME / 2000 / XP\n•Procesador: Pentium 3 a 700 MHz\n•RAM: 256 MB\n•Disco duro: 1GB Libres\n•Memoria de video: 32 MB\n•Tarjeta de sonido: compatible con DirectX",
-    "pr": 50,
+    "pr": 100,
     "a": "2003",
     "e": ""
   },
@@ -14491,7 +14887,7 @@
     "img": "00817.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: Intel Core2 Duo E8400 or AMD Phenom II x2 550\n•Memoria: 4 GB RAM\n•Gráficos: GeForce GTX 260 or Radion HD 4850\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -14527,7 +14923,7 @@
     "img": "00820.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows® 10/11, 64bit\n•Procesador: Intel® Core™ i5-8400 or AMD Ryzen™ 5 3400G\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA® GeForce® GTX 1060 (VRAM 6GB) or ​ AMD Radeon™ RX 590(VRAM 8GB)\n•DirectX: Version 12\n•Almacenamiento: 100 GB available space\n•Sistema Operativo: und Card:  16bit 48kHz ステレオ",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -14551,7 +14947,7 @@
     "img": "00809.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core Duo E8300 or AMD Phenom II X2 550\n•Memoria: 6 GB RAM\n•Gráficos: NVIDIA GeForce GT 220, 1 GB or AMD Radeon HD 4550, 1GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -14563,7 +14959,7 @@
     "img": "00889.webp",
     "g": "Accion",
     "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•SO: Windows® 10 64bit, Windows® 8.1 64bit\n•Procesador: Intel Core i5 4460 or over\n•Memoria: 6 GB de RAM\n•Gráficos: NVIDIA GeForce GTX 970 or over, VRAM 4GB or over\n•DirectX: Versión 11\n•Almacenamiento: 85 GB de espacio disponible",
-    "pr": 200,
+    "pr": 250,
     "a": "2021",
     "e": ""
   },
@@ -14575,7 +14971,7 @@
     "img": "01414.webp",
     "g": "Acción, Rol",
     "r": "•Sistema Operativo: Windows® 11\n•Procesador: Intel Core i5-10400, AMD Ryzen 5 2600 6 cores / 12 threads or higher\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060 VRAM 6GB, AMD Radeon RX 5600 XT (Rev. 2.0) VRAM 6GB\n•DirectX: Version 12\n•Almacenamiento: 125 GB available space\n•Sistema Operativo: und Card:  48000Hz 16bit Stereo",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -14587,7 +14983,7 @@
     "img": "00821.webp",
     "g": "Acción, Rol",
     "r": "•Requiere un procesador y un sistema operativo de 64 bits\n•SO: Windows® 10 64bit\n•Procesador: Intel® Core™ i5 3550 o superior\n•Memoria: 6 GB de RAM\n•Gráficos: NVIDIA® GeForce® GTX 780 VRAM 3GB o superior AMD Radeon™ R9 280 VRAM 3GB o superior\n•DirectX: Versión 11",
-    "pr": 200,
+    "pr": 250,
     "a": "2017",
     "e": ""
   },
@@ -14623,7 +15019,7 @@
     "img": "01968.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2016",
     "e": ""
   },
@@ -14851,7 +15247,7 @@
     "img": "01718.webp",
     "g": "JRPG, aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -14887,7 +15283,7 @@
     "img": "01999.webp",
     "g": "",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -14901,6 +15297,18 @@
     "r": "•Sistema Operativo: Windows 10 o 11\n•Procesador: Intel Core Core i3 8350k o AMD Ryzen3 3200G\n•Memoria: 8 Gigas de RAM\n•Gráficos: NVIDIA GeForce GTX 960 (VRAM4 Gigas) o AMD Radeon RX560 (VRAM 4 Gigas)\n•DirectX: Versión 12\n•Almacenamiento: 25 Gigas de espacio disponible",
     "pr": 200,
     "a": "2025",
+    "e": ""
+  },
+  {
+    "id": "02035",
+    "n": "Onimusha Way Of The Sword",
+    "t": "52.8 Gb",
+    "p": "PC",
+    "img": "02035.webp",
+    "g": "Acción, Aventura, Rol",
+    "r": "•Sistema Operativo: Windows 11\n•Procesador: Intel Core i5-8400 / AMD Ryzen 3 3100\n•Memoria: 16 GB RAM\n•Gráficos: GeForce GTX 1660(6GB) / Radeon RX 5500 XT(8GB)\n•DirectX: Version 12\n•Almacenamiento: 50 GB available space",
+    "pr": 250,
+    "a": "2026",
     "e": ""
   },
   {
@@ -15528,6 +15936,18 @@
     "e": ""
   },
   {
+    "id": "02036",
+    "n": "Phantom Blade Zero",
+    "t": "142.9 Gb",
+    "p": "PC",
+    "img": "02036.webp",
+    "g": "Acción, Rol",
+    "r": "•Sistema Operativo: Windows 10/11 (64bit required)\n•Procesador: Intel Core i7-8700K / AMD Ryzen 5 3600\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB\n•DirectX: Version 12\n•Almacenamiento: 145 GB available space",
+    "pr": 500,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "00877",
     "n": "Phantom Breaker Battle Grounds Ultimate",
     "t": "1.3 Gb",
@@ -15595,7 +16015,7 @@
     "img": "01380.webp",
     "g": "Estrategia, Simulación, Aventura",
     "r": "•Sistema Operativo: Windows XP / Vista / 7\n•Procesador: 1.0 GHz\n•Memoria: 512 MB RAM\n•Gráficos: GPU compatible DirectX\n•Almacenamiento: 200 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "1993",
     "e": ""
   },
@@ -15696,6 +16116,18 @@
     "e": ""
   },
   {
+    "id": "02031",
+    "n": "Planet Zoo",
+    "t": "22 Gb",
+    "p": "PS5",
+    "img": "02031.webp",
+    "g": "",
+    "r": "",
+    "pr": 1500,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "00892",
     "n": "Planta Vs Zombie",
     "t": "0.1 Gb",
@@ -15703,7 +16135,7 @@
     "img": "00892.webp",
     "g": "Estrategia",
     "r": "•SO: Windows XP / Vista / 7\n•Procesador: 1.2 GHz\n•Memoria: 1 GB de RAM\n•Gráficos: 128 MB de memoria gráfica, color de 16 bits o 32 bits\n•DirectX: 8 o superior\n•Disco Duro: Más de 65 MB de espacio libre\n•Sonido: Compatible con DirectX",
-    "pr": 50,
+    "pr": 100,
     "a": "2009",
     "e": ""
   },
@@ -15739,9 +16171,21 @@
     "img": "01671.webp",
     "g": "Survival horror, psicológico",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2024",
     "e": ""
+  },
+  {
+    "id": "02022",
+    "n": "Pokemon Pokopia [Port PC]",
+    "t": "21.8 Gb",
+    "p": "PC",
+    "img": "02022.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "01874",
@@ -15967,7 +16411,7 @@
     "img": "01759.webp",
     "g": "Acción, Aventura",
     "r": "•Tener la Consola Liberada",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -15991,7 +16435,7 @@
     "img": "01993.webp",
     "g": "Acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -16015,7 +16459,7 @@
     "img": "01674.webp",
     "g": "Metroidvania, acción-aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2024",
     "e": ""
   },
@@ -16075,7 +16519,7 @@
     "img": "00868.webp",
     "g": "Indie, Simulación, Estrategia",
     "r": "•Sistema Operativo: Windows® 10 Home 64 Bit\n•Procesador: Intel Core2 Duo 2.4Ghz or Higher / AMD 3Ghz or Higher\n•Memoria: 6 GB RAM\n•Gráficos: Nvidia 8600 / Radeon equivalent (2009 era)",
-    "pr": 50,
+    "pr": 100,
     "a": "2015",
     "e": ""
   },
@@ -16159,7 +16603,7 @@
     "img": "01496.webp",
     "g": "Disparos, Tactical",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III 700 MHz\n•Memoria: 128 MB RAM\n•Gráficos: 32 MB GPU",
-    "pr": 50,
+    "pr": 100,
     "a": "2003",
     "e": ""
   },
@@ -16219,7 +16663,7 @@
     "img": "00896.webp",
     "g": "Acción",
     "r": "•Una Calculadora",
-    "pr": 50,
+    "pr": 100,
     "a": "2000",
     "e": ""
   },
@@ -16267,7 +16711,7 @@
     "img": "01498.webp",
     "g": "FPS",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium II 233 MHz\n•Memoria: 64 MB RAM\n•Gráficos: 16 MB GPU",
-    "pr": 50,
+    "pr": 100,
     "a": "1999",
     "e": ""
   },
@@ -16339,7 +16783,7 @@
     "img": "00907.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Win7, 8.1, or 10 (64-Bit versions)\n•Procesador: Intel Core i5-3570 or AMD Ryzen 3 1300X\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GTX 780 3GB or AMD R9 280 3GB\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2019",
     "e": ""
   },
@@ -16351,7 +16795,7 @@
     "img": "01381.webp",
     "g": "Gestión, Simulación, Casual",
     "r": "•Sistema Operativo: Windows XP / Vista / 7\n•Procesador: 1.0 GHz\n•Memoria: 256 MB RAM\n•Gráficos: GPU compatible DirectX 8\n•Almacenamiento: 50 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2008",
     "e": ""
   },
@@ -16363,6 +16807,18 @@
     "img": "00971.webp",
     "g": "Simulation Games, Simulación",
     "r": "•Sistema Operativo: Windows 10 (64-bit versions only)\n•Procesador: Intel Core i5-3570K or AMD FX-8310\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 760 or AMD Radeon RX 470\n•DirectX: Version 12\n•Almacenamiento: 15 GB available space",
+    "pr": 200,
+    "a": "2023",
+    "e": ""
+  },
+  {
+    "id": "02052",
+    "n": "Ratchet And Clank [Port PC]",
+    "t": "24.9 Gb",
+    "p": "PC",
+    "img": "02052.webp",
+    "g": "Acción, Aventura, Plataformas",
+    "r": "•Sistema Operativo: Windows 10 64-bit (version 1909 or higher)\n•Procesador: Intel Core i3-8100 or AMD Ryzen 3 3100\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 960 or AMD Radeon RX 470\n•DirectX: Version 12\n•Almacenamiento: 75 GB available space",
     "pr": 200,
     "a": "2023",
     "e": ""
@@ -16387,7 +16843,7 @@
     "img": "01929.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -16483,7 +16939,7 @@
     "img": "02000.webp",
     "g": "",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -16495,7 +16951,7 @@
     "img": "00931.webp",
     "g": "Acción, Aventura, Indie",
     "r": "•Sistema Operativo: Windows 10, Windows 11\n•Procesador: Intel Core i5-4430 / AMD FX-6300\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB\n•DirectX: Version 11\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -16507,7 +16963,7 @@
     "img": "01480.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10 / Windows 11\n•Procesador: Dual Core with Hyper-Threading\n•Memoria: 2 GB RAM\n•Gráficos: Nvidia GeForce GTX 970 / AMD RX 480\n•DirectX: Version 9.0\n•Almacenamiento: 500 MB available space\n•Sistema Operativo: und Card:  DirectSound",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -16555,7 +17011,7 @@
     "img": "01907.webp",
     "g": "Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2026",
     "e": ""
   },
@@ -16651,7 +17107,7 @@
     "img": "01525.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i5-8400 @ 2.80GHz or AMD Ryzen 5 1600\n•Memoria: 16 GB RAM\n•Gráficos: AMD RX 580 / NV GTX 1070 / 6 GB VRAM\n•DirectX: Version 12\n•Almacenamiento: 100 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -16716,6 +17172,18 @@
     "e": ""
   },
   {
+    "id": "02037",
+    "n": "Remothered Red Nuns Legacy",
+    "t": "41.4 Gb",
+    "p": "PC",
+    "img": "02037.webp",
+    "g": "Acción, Aventura",
+    "r": "•Sistema Operativo: Windows 11 x64\n•Procesador: Ryzen 5 3600X / Core i5 11600K\n•Memoria: 16 GB RAM\n•Gráficos: Nvidia 2070 Super / Amd 5700 XT - 1920x1080, 30fps, DLSS/FSR Balanced, Preset LOW\n•Almacenamiento: 50 GB available space",
+    "pr": 200,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "01563",
     "n": "Replaced",
     "t": "3.5 Gb",
@@ -16759,7 +17227,7 @@
     "img": "00972.webp",
     "g": "Horror",
     "r": "•Pentium II 500 o superior.\n•256 MB de RAM.\n•Tarjeta aceleradora de video compatible con\n•DirectX u OpenGL (por ejemplo: NVidia GeForce 2).\n•Windows 2000 o XP.\n•DirectX 8.\n•500 MB libres de espacio en el disco rígido.",
-    "pr": 50,
+    "pr": 100,
     "a": "1997",
     "e": ""
   },
@@ -16783,7 +17251,7 @@
     "img": "00926.webp",
     "g": "Acción, Aventura, Survival Horror",
     "r": "•Procesador: Pentium II 500 o superior.\n•Memoria: 256 Megas de RAM.\n•Tarjeta aceleradora de vídeo compatible con DirectX u OpenGL (por ejemplo: NVidia GeForce 2).\n•Sistemas operativos: Windows 2000 o XP.\n•DirectX 8.",
-    "pr": 50,
+    "pr": 100,
     "a": "2000",
     "e": ""
   },
@@ -16807,7 +17275,7 @@
     "img": "01720.webp",
     "g": "Survival horror",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2020",
     "e": ""
   },
@@ -16843,7 +17311,7 @@
     "img": "00986.webp",
     "g": "Acción y Survival Horror",
     "r": "••Requiere un procesador y un sistema operativo de 64 bits\n••Sistema Operativo: Windows 10 (64 bit)\n••Procesador: AMD Ryzen 3 1200 | Intel Core i5-7500\n••Memoria: 8 Gigas de RAM\n••Gráficos: AMD Radeon RX 560 con 4 Gigas VRAM | NVIDIA GeForce GTX 1050 Ti con 4 Gigas VRAM\n••DirectX: Versión 12",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -16939,7 +17407,7 @@
     "img": "01721.webp",
     "g": "Survival horror",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2017",
     "e": ""
   },
@@ -17037,7 +17505,19 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
+  },
+  {
+    "id": "02016",
+    "n": "Resonance A Plague Tale Legacy",
+    "t": "31.8 Gb",
+    "p": "PC",
+    "img": "02016.webp",
+    "g": "Acción, Aventura",
+    "r": "•Sistema Operativo: Windows 10/11 64-bit\n•Procesador: AMD Ryzen 3 3100 / Intel Core i3-12100\n•Memoria: 16 GB RAM\n•Gráficos: 6 GB VRAM, AMD Radeon RX 5500 XT / Nvidia GeForce GTX 1060\n•DirectX: Version 12\n•Almacenamiento: 75 GB available space",
+    "pr": 200,
+    "a": "2026",
+    "e": ""
   },
   {
     "id": "00924",
@@ -17071,7 +17551,7 @@
     "img": "00925.webp",
     "g": "Acción",
     "r": "•Pentium II 400 MHz\n•128 MB RAM\n•CD-ROM Drive\n•16 MB en Tarjeta de Video compatible con DirectX 8.0a\n•Disco Duro: 800 Megas de Espacio libre\n•Sistemas Operativos: Windows 98/ME/2000/XP",
-    "pr": 50,
+    "pr": 100,
     "a": "2007",
     "e": ""
   },
@@ -17083,7 +17563,7 @@
     "img": "00927.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10 64-bit (version 1903)\n•Procesador: Intel Core i5-6400 (4 core 2.7GHz) AMD Ryzen 5 1500X (4 core 3.5GHz)\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060 (6 GB) AMD Radeon RX 580 (8 GB)\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -17167,7 +17647,7 @@
     "img": "00929.webp",
     "g": "Indie, Simulación, Estrategia",
     "r": "•Sistema Operativo: Windows 7\n•Procesador: Core 2 Duo\n•Memoria: 4 GB RAM\n•Gráficos: Intel HD Graphics 4000 or other shader model 4.0\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -17203,7 +17683,7 @@
     "img": "00936.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows® 10/11 64bit\n•Procesador: Intel Core i5-10400 or better, AMD Ryzen 5 1600 or better\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060 (VRAM 6GB) or better, AMD Radeon RX 5500 XT (VRAM 8GB) or better\n•DirectX: Version 12\n•Almacenamiento: 155 GB available space\n•Sistema Operativo: und Card:  16-bit stereo with 48KHz playback",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -17280,6 +17760,18 @@
     "e": ""
   },
   {
+    "id": "02069",
+    "n": "Rocket League",
+    "t": "41.2 Gb",
+    "p": "PC Online",
+    "img": "02069.webp",
+    "g": "Acción, Carreras, Deportes",
+    "r": "•Sistema Operativo: Windows 7 (64-bit) or newer\n•Procesador: 2.5 GHz Dual Core\n•Memoria: 4 GB RAM\n•Gráficos: NVIDIA GeForce 760 / AMD Radeon R7 270X\n•DirectX: Version 11\n•Almacenamiento: 41.2 GB available space",
+    "pr": 1000,
+    "a": "2015",
+    "e": ""
+  },
+  {
     "id": "00939",
     "n": "Rocket Rumble",
     "t": "7.1 Gb",
@@ -17347,7 +17839,7 @@
     "img": "01437.webp",
     "g": "Simulación, Deportes",
     "r": "•Sistema Operativo: Windows 10 or Windows 11\n•Procesador: Intel i5 6600K (3.5 GHz) / AMD Ryzen 5 1600X (3.6 GHz)\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1660 Ti (6 GB) / AMD RX 5700XT (8 GB)\n•DirectX: Version 12\n•Almacenamiento: 85 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -17378,7 +17870,7 @@
   {
     "id": "00975",
     "n": "Runescape Dragonwilds",
-    "t": "19.1 Gb",
+    "t": "17.2 Gb",
     "p": "PC",
     "img": "00975.webp",
     "g": "Adventure Games, Acción, Aventura, Rol, Early Access",
@@ -17779,7 +18271,7 @@
     "img": "02002.webp",
     "g": "",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2026",
     "e": ""
   },
@@ -17851,7 +18343,7 @@
     "img": "00966.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 7 64 bit\n•Procesador: i3-3220 INTEL or AMD Equivalent\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GTX 660/GTX 1050 or AMD Radeon HD 7770\n•DirectX: Version 11\n•Almacenamiento: 40 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
     "e": ""
   },
@@ -17887,7 +18379,7 @@
     "img": "01724.webp",
     "g": "Shooter en primera persona, acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2022",
     "e": ""
   },
@@ -17959,7 +18451,7 @@
     "img": "00991.webp",
     "g": "Accion",
     "r": "•OS: Windows 98/ME/2000/XP\n•Processor: Pentium 3 @ 800 MHz or Athlon Equivalent\n•Memory: 128 MB\n•Hard Drive: 860 MB Free\n•Video Memory: nVidia GeForce 2 or Radeon 7500\n•Sound Card: DirectX Compatible\n•DirectX: 9.0c",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -18007,7 +18499,7 @@
     "img": "00968.webp",
     "g": "Rol",
     "r": "•Sistema operativo: Windows 98 / ME / 2000 / XP\n•Procesador: Pentium 3 @ 1 GHz\n•Memoria: 256 MB\n•Disco duro: 1.2 GB Gratis\n•Gráficos de: 64 MB\n•Tarjeta de sonido: compatible con DirectX\n•DirectX: 9.0b",
-    "pr": 50,
+    "pr": 100,
     "a": "2005",
     "e": ""
   },
@@ -18067,7 +18559,7 @@
     "img": "01725.webp",
     "g": "Survival horror, terror psicológico",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2024",
     "e": ""
   },
@@ -18115,7 +18607,7 @@
     "img": "01970.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -18139,7 +18631,7 @@
     "img": "01676.webp",
     "g": "Terror psicológico",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2024",
     "e": ""
   },
@@ -18151,9 +18643,9 @@
     "img": "02003.webp",
     "g": "",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01062",
@@ -18163,7 +18655,7 @@
     "img": "01062.webp",
     "g": "Simulation Games, Simulación",
     "r": "•Sistema Operativo: 64-bit Windows 7 Service Pack 1, Windows 8 / 8.1 or Windows 10\n•Procesador: Intel Core i5-4690 @ 3.5 GHz or AMD Ryzen 5 1500X @ 3.7 GHz\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 970 | AMD Radeon RX 580\n•DirectX: Version 11\n•Almacenamiento: 80 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -18271,7 +18763,7 @@
     "img": "01063.webp",
     "g": "Action Games, Acción, Aventura, Indie, Simulación",
     "r": "•Sistema Operativo: Windows 7+\n•Procesador: 2.2GHz Dual Core\n•Memoria: 4 GB RAM\n•Gráficos: 512MB VRAM\n•DirectX: Version 11\n•Almacenamiento: 1 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2017",
     "e": ""
   },
@@ -18355,7 +18847,7 @@
     "img": "01008.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: 64-bit Windows 7, 64-bit Windows 8.1 or 64-bit Windows 10\n•Procesador: Intel CPU Core i3-2100 or AMD equivalent\n•Memoria: 4 GB RAM\n•Gráficos: AMD Radeon HD 7870 (2GB) or NVIDIA GeForce GTX 660 (2GB)",
-    "pr": 200,
+    "pr": 250,
     "a": "2017",
     "e": ""
   },
@@ -18403,7 +18895,7 @@
     "img": "01529.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 or later\n•Procesador: Intel CPU Core i5-9400f or equivalent\n•Memoria: 16 GB RAM\n•Gráficos: Nvidia 2060, Intel Arc A750, AMD Radeon RX 6600 or equivalent (6GB minimum)\n•DirectX: Version 12\n•Almacenamiento: 95 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -18475,7 +18967,7 @@
     "img": "01641.webp",
     "g": "Shooter táctico, sigilo",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2021",
     "e": ""
   },
@@ -18523,7 +19015,7 @@
     "img": "01046.webp",
     "g": "Acción, Casual",
     "r": "•Sistema Operativo: Window 10\n•Procesador: 2+ Cores, 2+ GHz\n•Memoria: 4 GB RAM\n•Gráficos: 2GB VRAM\n•DirectX: Version 11\n•Almacenamiento: 1 GB available space\n•Sistema Operativo: und Card:  Yes",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -18715,7 +19207,7 @@
     "img": "01981.webp",
     "g": "Carreras Arcade",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2025",
     "e": ""
   },
@@ -18835,7 +19327,7 @@
     "img": "02010.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -19063,7 +19555,7 @@
     "img": "01051.webp",
     "g": "Acción, Aventura, Casual, Indie, Simulación",
     "r": "•Sistema Operativo: Windows 10+\n•Procesador: Intel Core i5-7400 @ 3.3 GHz or AMD Ryzen 3 3300X\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1050-TI or AMD Radeon RX 5500 XT\n•Almacenamiento: 10 GB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -19164,6 +19656,18 @@
     "e": ""
   },
   {
+    "id": "02041",
+    "n": "Star Wars Galactic Racer",
+    "t": "35.4 Gb",
+    "p": "PC",
+    "img": "02041.webp",
+    "g": "Acción, Aventura, Carreras, Simulación, Deportes",
+    "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel Core i5-8400 / AMD Ryzen 5 2600\n•Memoria: 12 GB RAM\n•Gráficos: Nvidia RTX 2060 / Intel Arc A580 / AMD Radeon RX 5600 XT 6GB\n•Almacenamiento: 50 GB available space",
+    "pr": 200,
+    "a": "2026",
+    "e": ""
+  },
+  {
     "id": "01066",
     "n": "Star Wars Jedi Fallen Order",
     "t": "57.5 Gb",
@@ -19171,7 +19675,7 @@
     "img": "01066.webp",
     "g": "Action Games, Acción, Aventura",
     "r": "•Sistema Operativo: 64-bit Windows 7/8.1/10\n•Procesador: AMD FX-6100/Intel i3-3220 or Equivalent\n•Memoria: 8 GB RAM\n•Gráficos: AMD Radeon HD 7750, NVIDIA GeForce GTX 650 or Equivalent\n•DirectX: Version 11\n•Almacenamiento: 55 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2019",
     "e": ""
   },
@@ -19183,7 +19687,7 @@
     "img": "01727.webp",
     "g": "Acción-aventura, Soulslike",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2019",
     "e": ""
   },
@@ -19279,7 +19783,7 @@
     "img": "02011.webp",
     "g": "Acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2026",
     "e": ""
   },
@@ -19315,7 +19819,7 @@
     "img": "01090.webp",
     "g": "Estrategia en tiempo real",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium 133 MHz\n•Memoria: 16 MB RAM\n•Gráficos: SVGA\n•DirectX: Version 7\n•Almacenamiento: 80 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1998",
     "e": ""
   },
@@ -19339,7 +19843,7 @@
     "img": "01052.webp",
     "g": "Indie, Rol, Simulación",
     "r": "•Sistema Operativo: Windows Vista or greater\n•Procesador: 2 Ghz\n•Memoria: 2 GB RAM\n•Gráficos: 256 mb video memory, shader model 3.0+\n•DirectX: Version 10\n•Almacenamiento: 500 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2016",
     "e": ""
   },
@@ -19471,7 +19975,7 @@
     "img": "01728.webp",
     "g": "RPG de acción",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2022",
     "e": ""
   },
@@ -19483,7 +19987,7 @@
     "img": "01532.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel® Core™ i5-7600k Processor / AMD Ryzen™ 5 1600X Processor\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1060 6GB or AMD Radeon RX 580 8GB\n•DirectX: Version 12\n•Almacenamiento: 62 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -19639,7 +20143,7 @@
     "img": "01533.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10 (64 bit required)\n•Procesador: Intel Core i5-7500 / AMD Ryzen 3 1200\n•Memoria: 8 GB RAM\n•Gráficos: GTX1060 (VRAM 6GB) / Radeon RX 580 (VRAM 4GB)\n•DirectX: Version 12\n•Almacenamiento: 60 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -20083,7 +20587,7 @@
     "img": "01105.webp",
     "g": "Plataformas",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 7\n•Almacenamiento: 500 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1999",
     "e": ""
   },
@@ -20191,7 +20695,7 @@
     "img": "01110.webp",
     "g": "Lucha",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 7\n•Almacenamiento: 200 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "1997",
     "e": ""
   },
@@ -20203,7 +20707,7 @@
     "img": "01041.webp",
     "g": "Acción, Deportes",
     "r": "•Sistema Operativo: Windows 7/8/10 (64-bit OS required)\n•Procesador: Intel Core i3-4160 @ 3.60GHz or equivalent\n•Memoria: 6 GB RAM\n•Gráficos: NVIDIA GeForce GTX 660 2GB, GTX 750Ti 2GB, or equivalent\n•DirectX: Version 11\n•Almacenamiento: 60 GB available space\n•Sistema Operativo: und Card:  DirectX compatible soundcard or onboard chipset",
-    "pr": 200,
+    "pr": 250,
     "a": "2017",
     "e": ""
   },
@@ -20263,7 +20767,7 @@
     "img": "01451.webp",
     "g": "Acción",
     "r": "•Sistema Operativo: Windows 10 version 21H1 (build 19043) or newer\n•Procesador: Intel Core i5 (x86, x64 architecture with SSE2 instruction set support, ARM64)\n•Memoria: 4 GB RAM\n•Gráficos: 1GB VRAM\n•DirectX: Version 10\n•Almacenamiento: 1 GB available space\n•Sistema Operativo: und Card:  Any compatible soundcard",
-    "pr": 50,
+    "pr": 100,
     "a": "2025",
     "e": ""
   },
@@ -20311,7 +20815,7 @@
     "img": "01117.webp",
     "g": "Sandbox, Aventura",
     "r": "•Sistema Operativo: Windows 7\n•Procesador: Dual Core 2.0 GHz\n•Memoria: 2 GB RAM\n•Gráficos: 128 MB VRAM\n•DirectX: Version 9\n•Almacenamiento: 200 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "2011",
     "e": ""
   },
@@ -20383,7 +20887,7 @@
     "img": "01687.webp",
     "g": "RPG de acción, shooter isométrico",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2021",
     "e": ""
   },
@@ -20443,7 +20947,7 @@
     "img": "01988.webp",
     "g": "",
     "r": "",
-    "pr": 200,
+    "pr": 250,
     "a": "2026",
     "e": ""
   },
@@ -20457,7 +20961,7 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01535",
@@ -20683,7 +21187,7 @@
     "img": "01536.webp",
     "g": "Acción, Aventura, Rol",
     "r": "•Sistema Operativo: Windows 10 64bit 22H2\n•Procesador: Intel Core i3-6300 or AMD Ryzen 3 1200\n•Memoria: 12 GB RAM\n•Gráficos: GeForce GTX 970 or Radeon RX 580 or Arc A580\n•DirectX: Version 11\n•Almacenamiento: 70 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2025",
     "e": ""
   },
@@ -20719,7 +21223,7 @@
     "img": "01136.webp",
     "g": "Supervivencia, Construcción",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i5-8400 / Ryzen 5 2600\n•Memoria: 16 GB RAM\n•Gráficos: GTX 1060 / RX 580\n•DirectX: Version 12\n•Almacenamiento: 60 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -20904,6 +21408,18 @@
     "e": ""
   },
   {
+    "id": "02053",
+    "n": "The Last Guardian [Port PC]",
+    "t": "23.9 Gb",
+    "p": "PC",
+    "img": "02053.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 200,
+    "a": "2016",
+    "e": ""
+  },
+  {
     "id": "01147",
     "n": "The Last Of Us Part I",
     "t": "66.1 Gb",
@@ -20911,7 +21427,7 @@
     "img": "01147.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10/11\n•Procesador: Ryzen 5 1500X / Intel i7-4770K\n•Memoria: 16 GB RAM\n•Gráficos: GTX 970 / RX 470\n•DirectX: Version 12\n•Almacenamiento: 100 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -20988,6 +21504,18 @@
     "e": ""
   },
   {
+    "id": "02054",
+    "n": "The Legend Of Zelda Breath Of The Wild [Port PC]",
+    "t": "29.5 Gb",
+    "p": "PC",
+    "img": "02054.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 200,
+    "a": "2017",
+    "e": ""
+  },
+  {
     "id": "01893",
     "n": "The Legend of Zelda Echoes of Wisdom",
     "t": "7.5 Gb",
@@ -21012,6 +21540,30 @@
     "e": ""
   },
   {
+    "id": "02055",
+    "n": "The Legend Of Zelda Ocarina Of Time 3D [Port PC]",
+    "t": "3.8 Gb",
+    "p": "PC",
+    "img": "02055.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 100,
+    "a": "2011",
+    "e": ""
+  },
+  {
+    "id": "02020",
+    "n": "The Legend Of Zelda Ocarina Of Time [Port PC]",
+    "t": "32.6 Gb",
+    "p": "PC",
+    "img": "02020.webp",
+    "g": "",
+    "r": "",
+    "pr": 500,
+    "a": "2026",
+    "e": "true"
+  },
+  {
     "id": "01895",
     "n": "The Legend of Zelda Skyward Sword HD",
     "t": "7.1 Gb",
@@ -21030,6 +21582,18 @@
     "p": "N Switch",
     "img": "01891.webp",
     "g": "Acción, Aventura, Open World",
+    "r": "",
+    "pr": 200,
+    "a": "2023",
+    "e": ""
+  },
+  {
+    "id": "02056",
+    "n": "The Legend Of Zelda Tears Of The Kingdom [Port PC]",
+    "t": "17.9 Gb",
+    "p": "PC",
+    "img": "02056.webp",
+    "g": "Acción, Aventura",
     "r": "",
     "pr": 200,
     "a": "2023",
@@ -21163,7 +21727,7 @@
     "img": "01157.webp",
     "g": "Rol, Ciencia ficción",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i7-7700 / Ryzen 5 1600\n•Memoria: 16 GB RAM\n•Gráficos: GTX 1060 / RX 590\n•DirectX: Version 12\n•Almacenamiento: 62 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2023",
     "e": ""
   },
@@ -21331,7 +21895,7 @@
     "img": "01168.webp",
     "g": "Construcción, Supervivencia",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel i3-2100\n•Memoria: 4 GB RAM\n•Gráficos: GTX 650 / Radeon HD 7750\n•DirectX: Version 11\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2022",
     "e": ""
   },
@@ -21357,6 +21921,18 @@
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel Core 2 Duo\n•Memoria: 4 GB RAM\n•Gráficos: GTX 260 / Radeon HD 4850\n•DirectX: Version 9\n•Almacenamiento: 25 GB",
     "pr": 200,
     "a": "2011",
+    "e": ""
+  },
+  {
+    "id": "02026",
+    "n": "The Witcher 3 Remastered",
+    "t": "59.4 Gb",
+    "p": "PC",
+    "img": "02026.webp",
+    "g": "Rol, Open World",
+    "r": "•Sistema Operativo: Windows 10/11 64-bit\n•Procesador: Intel Core i5-7400 / AMD Ryzen 5 1600\n•Memoria: 8 GB RAM\n•Gráficos: Nvidia GTX 970 / Radeon RX 480\n•DirectX: Version 12\n•Almacenamiento: 50 GB available space",
+    "pr": 250,
+    "a": "2022",
     "e": ""
   },
   {
@@ -21453,6 +22029,18 @@
     "r": "•Sistema Operativo: Windows 10 (64-bit)\n•Procesador: Intel Core i5-6600K / AMD Ryzen 3 1200\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 1650 / AMD RX 570 (4 GB VRAM)\n•DirectX: Version 11\n•Almacenamiento: 8 GB available space",
     "pr": 100,
     "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02057",
+    "n": "TheOrder1886 [Port PC]",
+    "t": "28.6 Gb",
+    "p": "PC",
+    "img": "02057.webp",
+    "g": "Acción, Aventura",
+    "r": "",
+    "pr": 200,
+    "a": "2015",
     "e": ""
   },
   {
@@ -21931,7 +22519,7 @@
     "img": "01462.webp",
     "g": "Rol",
     "r": "•Sistema Operativo: Windows XP or later\n•Procesador: x86-compatible 800MHz processor\n•Memoria: 512MB\n•Gráficos: DirectX-compatible 3D graphics with at least 64MB of addressable memory (such as an ATI Radeon 7200, NVIDIA GeForce 2, or Intel GMA 950)\n•DirectX: ®:  9.0c",
-    "pr": 50,
+    "pr": 100,
     "a": "2009",
     "e": ""
   },
@@ -22051,7 +22639,7 @@
     "img": "01208.webp",
     "g": "Estrategia",
     "r": "•Sistema Operativo: Windows 7\n•Procesador: Intel Core 2 Duo\n•Memoria: 2 GB RAM\n•Gráficos: 256 MB VRAM\n•DirectX: Version 9\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2012",
     "e": ""
   },
@@ -22171,7 +22759,7 @@
     "img": "01539.webp",
     "g": "Acción, Estrategia",
     "r": "•Sistema Operativo: Windows 7 64-bit\n•Procesador: Intel i3/Ryzen 3 series\n•Memoria: 6 GB RAM\n•Gráficos: Nvidia GTX 900/AMD RX 400 series | Intel Iris Xe Graphics\n•DirectX: Version 11\n•Almacenamiento: 120 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -22315,7 +22903,7 @@
     "img": "01228.webp",
     "g": "Plataformas, Puzle",
     "r": "•Sistema Operativo: Windows XP/Vista/7\n•Procesador: Intel Pentium 4\n•Memoria: 1 GB RAM\n•Gráficos: 128 MB VRAM\n•DirectX: Version 9\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2009",
     "e": ""
   },
@@ -22459,8 +23047,20 @@
     "img": "01235.webp",
     "g": "Simulación, Conducción",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel i3-2100\n•Memoria: 4 GB RAM\n•Gráficos: GTX 650 / Radeon HD 7750\n•DirectX: Version 11\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2021",
+    "e": ""
+  },
+  {
+    "id": "02018",
+    "n": "Truck World Australia",
+    "t": "36.9 Gb",
+    "p": "PC",
+    "img": "02018.webp",
+    "g": "Acción, Rol",
+    "r": "•OS *: Windows 7/8/10 (64-bit)\n•Processor: Intel i3-4130 3.4 GHz / AMD Ryzen 3 2200U 3.4 GHz\n•Memory: 16 GB RAM\n•Graphics: 6 GB, GeForce GTX 1060 / Radeon RX 580\n•DirectX: Version 11\n•Storage: 30 GB available space",
+    "pr": 200,
+    "a": "2027",
     "e": ""
   },
   {
@@ -22543,7 +23143,7 @@
     "img": "01629.webp",
     "g": "Deportes",
     "r": "•Tener la Consola Liberada",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -22555,7 +23155,7 @@
     "img": "01754.webp",
     "g": "Acción, Aventura, Indie, Rol, Estrategia",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i3-3220 CPU @ 3.30GHz\n•Memoria: 8 GB RAM\n•Gráficos: Intel HD Graphics\n•DirectX: Version 11\n•Almacenamiento: 500 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2024",
     "e": ""
   },
@@ -22603,7 +23203,7 @@
     "img": "01240.webp",
     "g": "Puzle, Comedia",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 8\n•Almacenamiento: 200 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "2003",
     "e": ""
   },
@@ -22615,7 +23215,7 @@
     "img": "01241.webp",
     "g": "Puzle, Comedia",
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 8\n•Almacenamiento: 300 MB",
-    "pr": 50,
+    "pr": 100,
     "a": "2004",
     "e": ""
   },
@@ -22639,7 +23239,7 @@
     "img": "01242.webp",
     "g": "Acción, Aventura",
     "r": "•Sistema Operativo: Windows 10/11\n•Procesador: Intel i5-4330 / Ryzen 3 1200\n•Memoria: 16 GB RAM\n•Gráficos: GTX 960 / RX 570\n•DirectX: Version 12\n•Almacenamiento: 126 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2022",
     "e": ""
   },
@@ -22665,6 +23265,18 @@
     "r": "",
     "pr": 500,
     "a": "2022",
+    "e": ""
+  },
+  {
+    "id": "02058",
+    "n": "Uncharted The Nathan Drake Collection [Port PC]",
+    "t": "58.9 Gb",
+    "p": "PC",
+    "img": "02058.webp",
+    "g": "Acción, Aventura",
+    "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i5-4430 / AMD Ryzen 3 1200\n•Memoria: 8 GB RAM\n•Gráficos: NVIDIA GTX 960 (4 GB) / AMD R9 290X (4 GB)\n•DirectX: Version 12\n•Almacenamiento: 58.9 GB available space",
+    "pr": 250,
+    "a": "2015",
     "e": ""
   },
   {
@@ -22747,16 +23359,16 @@
     "img": "01651.webp",
     "g": "Deportes, boxeo",
     "r": "",
-    "pr": 2000,
+    "pr": 1000,
     "a": "2025",
     "e": ""
   },
   {
-    "id": "01541",
-    "n": "Undisputed [HV]",
-    "t": "11.4 Gb",
+    "id": "02038",
+    "n": "Undisputed",
+    "t": "8.5 Gb",
     "p": "PC",
-    "img": "01541.webp",
+    "img": "02038.webp",
     "g": "Acción, Simulación, Deportes",
     "r": "•Sistema Operativo: Windows 10 or higher\n•Procesador: Intel i5 7500 (3.4GHz) OR AMD 5 1600(3.2GHz)\n•Memoria: 8 GB RAM\n•Gráficos: GeForce GTX 1660 OR AMD Rx 590\n•DirectX: Version 11\n•Almacenamiento: 40 GB available space",
     "pr": 100,
@@ -22831,7 +23443,7 @@
     "img": "01250.webp",
     "g": "Terror narrativo",
     "r": "•Sistema Operativo: Windows 10/11\n•Procesador: Intel i5-8400 / Ryzen 5 2600\n•Memoria: 8 GB RAM\n•Gráficos: GTX 1060 / RX 580\n•DirectX: Version 12\n•Almacenamiento: 80 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2024",
     "e": ""
   },
@@ -22891,7 +23503,7 @@
     "img": "01256.webp",
     "g": "Supervivencia, Mundo abierto",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel i5-2500\n•Memoria: 8 GB RAM\n•Gráficos: GTX 500 series\n•DirectX: Version 11\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2021",
     "e": ""
   },
@@ -22905,6 +23517,18 @@
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i5-8400 / Ryzen 5 1600\n•Memoria: 8 GB RAM\n•Gráficos: GTX 1060 / RX 580\n•DirectX: Version 12\n•Almacenamiento: 25 GB",
     "pr": 100,
     "a": "2022",
+    "e": ""
+  },
+  {
+    "id": "02039",
+    "n": "Valor Mortis",
+    "t": "38.4 Gb",
+    "p": "PC",
+    "img": "02039.webp",
+    "g": "Acción, Aventura, Rol",
+    "r": "•Sistema Operativo: Windows 10/11\n•Procesador: Ryzen 5 3600 / Core i5-10600K\n•Memoria: 16 GB RAM\n•Gráficos: RX 5600 XT / GTX 1660Ti\n•DirectX: Version 12\n•Almacenamiento: 60 GB available space",
+    "pr": 200,
+    "a": "2026",
     "e": ""
   },
   {
@@ -22929,6 +23553,18 @@
     "r": "•Sistema Operativo: Windows XP\n•Procesador: Pentium III\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 7\n•Almacenamiento: 2 GB",
     "pr": 100,
     "a": "2000",
+    "e": ""
+  },
+  {
+    "id": "02040",
+    "n": "Vampires Bloodlord Rising",
+    "t": "15.7 Gb",
+    "p": "PC",
+    "img": "02040.webp",
+    "g": "Acción, Aventura, Rol, Simulación, Early Access",
+    "r": "•Sistema Operativo: Windows 10 (x64)\n•Procesador: Intel Core i5-12600K or AMD Ryzen 5 5600X\n•Memoria: 16 GB RAM\n•Gráficos: NVIDIA GeForce GTX 1070, 8 GB or AMD Radeon RX Vega 56, 8 GB or Intel Arc A580, 8 GB\n•DirectX: Version 12\n•Almacenamiento: 20 GB available space",
+    "pr": 200,
+    "a": "2026",
     "e": ""
   },
   {
@@ -23083,7 +23719,7 @@
     "img": "01272.webp",
     "g": "Estrategia en tiempo real",
     "r": "•Sistema Operativo: Windows XP/Vista/7\n•Procesador: Pentium II\n•Memoria: 256 MB RAM\n•Gráficos: 32 MB VRAM\n•DirectX: Version 7\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "1999",
     "e": ""
   },
@@ -23131,7 +23767,7 @@
     "img": "01271.webp",
     "g": "Estrategia en tiempo real",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel Pentium 4\n•Memoria: 1 GB RAM\n•Gráficos: 128 MB VRAM\n•DirectX: Version 9\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2020",
     "e": ""
   },
@@ -23287,7 +23923,7 @@
     "img": "01287.webp",
     "g": "Acción, Mundo abierto",
     "r": "•Sistema Operativo: Windows 10\n•Procesador: Intel i5-4460 / Ryzen 5 1400\n•Memoria: 8 GB RAM\n•Gráficos: GTX 970 / RX 480\n•DirectX: Version 12\n•Almacenamiento: 80 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
@@ -23299,7 +23935,7 @@
     "img": "01945.webp",
     "g": "Acción, Aventura",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2023",
     "e": ""
   },
@@ -23503,7 +24139,7 @@
     "img": "01297.webp",
     "g": "Roguelike, Acción",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel i3-2100\n•Memoria: 4 GB RAM\n•Gráficos: GTX 650 / Radeon HD 7750\n•DirectX: Version 11\n•Almacenamiento: 1 GB",
-    "pr": 50,
+    "pr": 100,
     "a": "2018",
     "e": ""
   },
@@ -23527,7 +24163,7 @@
     "img": "01299.webp",
     "g": "Disparos, Acción",
     "r": "•Sistema Operativo: Windows 7/8/10\n•Procesador: Intel i7-3770 / Ryzen 5 1600\n•Memoria: 8 GB RAM\n•Gráficos: GTX 770 / Radeon R9 290\n•DirectX: Version 11\n•Almacenamiento: 55 GB",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
     "e": ""
   },
@@ -23589,7 +24225,7 @@
     "r": "",
     "pr": 2000,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "01304",
@@ -23647,7 +24283,7 @@
     "img": "01367.webp",
     "g": "Puzle, Física, Indie",
     "r": "•Sistema Operativo: Windows XP / Vista / 7\n•Procesador: 1.0 GHz\n•Memoria: 512 MB RAM\n•Gráficos: GPU compatible con OpenGL 1.4\n•Almacenamiento: 100 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2008",
     "e": ""
   },
@@ -23698,6 +24334,18 @@
     "pr": 500,
     "a": "2022",
     "e": ""
+  },
+  {
+    "id": "02066",
+    "n": "Wow Forever",
+    "t": "49 Gb",
+    "p": "PC Online",
+    "img": "02066.webp",
+    "g": "",
+    "r": "",
+    "pr": 1000,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "01591",
@@ -23791,7 +24439,7 @@
     "img": "01958.webp",
     "g": "Deportes, Lucha libre",
     "r": "",
-    "pr": 2000,
+    "pr": 1500,
     "a": "2025",
     "e": ""
   },
@@ -23851,8 +24499,20 @@
     "img": "01350.webp",
     "g": "Estrategia",
     "r": "•Sistema Operativo: Windows® 7 x64-bit\n•Procesador: Intel Core 2 Duo E4700 2.6 GHz or AMD Phenom 9950 Quad Core 2.6 GHz\n•Memoria: 4 GB RAM\n•Gráficos: 1GB ATI Radeon HD 5770, 1GB NVIDIA GeForce GTX 460 or better\n•DirectX: Version 11\n•Almacenamiento: 65 GB available space\n•Sistema Operativo: und Card:  DirectX Compatible Sound Device",
-    "pr": 200,
+    "pr": 250,
     "a": "2018",
+    "e": ""
+  },
+  {
+    "id": "02021",
+    "n": "Xenoblade Chronicles 2 [Port PC]",
+    "t": "16.3 Gb",
+    "p": "PC",
+    "img": "02021.webp",
+    "g": "",
+    "r": "",
+    "pr": 200,
+    "a": "2026",
     "e": ""
   },
   {
@@ -23865,6 +24525,42 @@
     "r": "",
     "pr": 200,
     "a": "2022",
+    "e": ""
+  },
+  {
+    "id": "02065",
+    "n": "Xenoblade Chronicles 3 [Port PC]",
+    "t": "20.5 Gb",
+    "p": "PC",
+    "img": "02065.webp",
+    "g": "",
+    "r": "",
+    "pr": "",
+    "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02019",
+    "n": "Xenoblade Chronicles Definitive Edition [Port PC]",
+    "t": "15.5 Gb",
+    "p": "PC",
+    "img": "02019.webp",
+    "g": "",
+    "r": "",
+    "pr": 200,
+    "a": "2026",
+    "e": ""
+  },
+  {
+    "id": "02064",
+    "n": "Xenoblade Chronicles X Definitive Edition [Port PC]",
+    "t": "15 Gb",
+    "p": "PC",
+    "img": "02064.webp",
+    "g": "",
+    "r": "",
+    "pr": "",
+    "a": "2026",
     "e": ""
   },
   {
@@ -24007,7 +24703,7 @@
     "img": "01369.webp",
     "g": "Estrategia, Cartas",
     "r": "•Sistema Operativo: Windows 98 / XP\n•Procesador: Pentium II 350 MHz\n•Memoria: 64 MB RAM\n•Gráficos: GPU compatible DirectX 8\n•Almacenamiento: 300 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2003",
     "e": ""
   },
@@ -24019,7 +24715,7 @@
     "img": "01319.webp",
     "g": "Simulación",
     "r": "•Sistema Operativo: Windows 7x64, Windows 8x64 (64-bit OS Required)\n•Procesador: 2.5GHz CPU\n•Memoria: 2 GB RAM\n•Gráficos: 512MB DirectX 11.0 compatible video card\n•DirectX: Version 11\n•Almacenamiento: 2 GB available space\n•Sistema Operativo: und Card:  DirectX 11.0 compatible sound card",
-    "pr": 50,
+    "pr": 100,
     "a": "2016",
     "e": ""
   },
@@ -24043,7 +24739,7 @@
     "img": "01320.webp",
     "g": "Acción, Indie, Rol, Simulación, Early Access",
     "r": "•Sistema Operativo: Win XP\n•Procesador: INTEL i3/ AMD R3\n•Memoria: 2 GB RAM\n•Gráficos: Nvidia GTX 660\n•DirectX: Version 10\n•Almacenamiento: 300 MB available space",
-    "pr": 50,
+    "pr": 100,
     "a": "2023",
     "e": ""
   },
@@ -24067,7 +24763,7 @@
     "img": "01370.webp",
     "g": "Disparos en tercera persona, Cooperativo, Acción",
     "r": "•Sistema Operativo: Windows 10 64-bit\n•Procesador: Intel Core i3-6100 / AMD FX-6300\n•Memoria: 4 GB RAM\n•Gráficos: NVIDIA GTX 1030 / AMD RX 550\n•Almacenamiento: 50 GB available space",
-    "pr": 200,
+    "pr": 250,
     "a": "2020",
     "e": ""
   },
