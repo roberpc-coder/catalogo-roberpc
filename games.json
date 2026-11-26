@@ -1933,7 +1933,7 @@
   },
   {
     "id": "01924",
-    "n": "Battlefield 3 Online [Zolemu y Fairplay]",
+    "n": "Battlefield 3 Online Zolemu",
     "t": "36 Gb",
     "p": "PC Online",
     "img": "01924.webp",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "01581",
-    "n": "Capcom Fighting",
+    "n": "Capcom Fighting Collection",
     "t": "3.4 Gb",
     "p": "PC",
     "img": "01581.webp",
@@ -3301,7 +3301,7 @@
   },
   {
     "id": "01550",
-    "n": "Capcom Fighting 2",
+    "n": "Capcom Fighting Collection 2",
     "t": "3.4 Gb",
     "p": "PC",
     "img": "01550.webp",
@@ -3493,7 +3493,7 @@
   },
   {
     "id": "01394",
-    "n": "Castlevania Lords of Shadow 2",
+    "n": "Castlevania Lords of Shadow 2 Revelation",
     "t": "15.0 Gb",
     "p": "PC",
     "img": "01394.webp",
@@ -7929,7 +7929,7 @@
     "r": "",
     "pr": 200,
     "a": "2026",
-    "e": "true"
+    "e": ""
   },
   {
     "id": "00747",
@@ -8938,6 +8938,18 @@
     "pr": 2000,
     "a": "2013",
     "e": ""
+  },
+  {
+    "id": "02070",
+    "n": "Grand Theft Auto VI",
+    "t": "220 Gb",
+    "p": "PS5",
+    "img": "02070.webp",
+    "g": "Accion",
+    "r": "",
+    "pr": 8000,
+    "a": "2026",
+    "e": "true"
   },
   {
     "id": "01647",
